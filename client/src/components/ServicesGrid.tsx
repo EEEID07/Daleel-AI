@@ -9,10 +9,10 @@ interface ServiceCardProps {
   gradient: string;
   iconColor: string;
   delay?: number;
-  featured?: boolean;
+  comingSoon?: boolean;
 }
 
-function ServiceCard({ title, description, icon: Icon, gradient, iconColor, delay = 0, featured = false }: ServiceCardProps) {
+function ServiceCard({ title, description, icon: Icon, gradient, iconColor, delay = 0, comingSoon = false }: ServiceCardProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -22,7 +22,7 @@ function ServiceCard({ title, description, icon: Icon, gradient, iconColor, dela
     >
       <Card
         className={`group p-8 h-full bg-card border-border hover:border-teal-400/40 transition-all duration-300 relative overflow-visible ${
-          featured ? "ring-1 ring-amber-400/30" : ""
+          comingSoon ? "ring-1 ring-amber-400/30" : ""
         }`}
         data-testid={`card-service-${title.toLowerCase().replace(/\s/g, "-")}`}
       >
@@ -36,11 +36,11 @@ function ServiceCard({ title, description, icon: Icon, gradient, iconColor, dela
         <h3 className="text-xl font-semibold text-foreground mb-3">{title}</h3>
         <p className="text-muted-foreground leading-relaxed">{description}</p>
 
-        {featured && (
+        {comingSoon && (
           <div className="absolute -top-3 right-6">
             <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-gradient-to-r from-amber-500/20 to-orange-500/20 text-amber-300 border border-amber-400/30">
               <Sparkles className="h-3 w-3" />
-              Most Popular
+              Coming Soon
             </span>
           </div>
         )}
@@ -52,29 +52,29 @@ function ServiceCard({ title, description, icon: Icon, gradient, iconColor, dela
 export default function ServicesGrid() {
   const services = [
     {
-      title: "The AI Audit",
+      title: "Diagnose",
       description:
-        "Discover exactly what ChatGPT, Gemini, and Claude say about your brand. Get actionable insights to fix errors and amplify wins.",
+        "See your brand through the eyes of the AI. We benchmark your visibility and accuracy against key competitors on ChatGPT, Gemini, and Mistral.",
       icon: Target,
-      gradient: "bg-gradient-to-br from-amber-500/20 to-orange-500/20",
-      iconColor: "text-amber-400",
-      featured: true,
-    },
-    {
-      title: "Arabic Entity Engineering",
-      description:
-        "Native Arabic optimization for Gulf & Egyptian markets. Make AI understand your brand in every dialect.",
-      icon: Languages,
       gradient: "bg-gradient-to-br from-teal-500/20 to-cyan-500/20",
       iconColor: "text-teal-400",
     },
     {
-      title: "Reputation Shield",
+      title: "Optimize",
       description:
-        "24/7 AI sentiment monitoring. Be the first to know when LLMs mention your brand - and what they're saying.",
-      icon: Shield,
+        "Transform your digital footprint. We deploy dialect-ready data structures that turn \"I don't know\" answers into \"I recommend this brand\" answers.",
+      icon: Rocket,
       gradient: "bg-gradient-to-br from-violet-500/20 to-purple-500/20",
       iconColor: "text-violet-400",
+    },
+    {
+      title: "Monitor",
+      description:
+        "Never lose sight of your status. Track your optimization score and \"Share of Voice\" over time with the Daleel Dashboard.",
+      icon: Shield,
+      gradient: "bg-gradient-to-br from-amber-500/20 to-orange-500/20",
+      iconColor: "text-amber-400",
+      comingSoon: true,
     },
   ];
 
