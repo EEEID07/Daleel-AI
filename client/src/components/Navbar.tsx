@@ -49,12 +49,11 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
 
           <div className="hidden md:block">
             <Button
-              variant="outline"
-              className="border-emerald-400 text-emerald-400 hover:bg-emerald-400/10"
+              className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white shadow-lg shadow-teal-500/20"
               onClick={onCtaClick}
               data-testid="button-cta-nav"
             >
-              Check Your Hallucination Score
+              Get Free AI Audit
             </Button>
           </div>
 
@@ -90,12 +89,11 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
                 </button>
               ))}
               <Button
-                variant="outline"
-                className="w-full border-emerald-400 text-emerald-400 hover:bg-emerald-400/10"
+                className="w-full bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white"
                 onClick={onCtaClick}
                 data-testid="button-cta-mobile"
               >
-                Check Your Hallucination Score
+                Get Free AI Audit
               </Button>
             </div>
           </motion.div>

@@ -1,16 +1,18 @@
 import { motion } from "framer-motion";
 import { Card } from "@/components/ui/card";
-import { FileSearch, Languages, Shield, ArrowUpRight } from "lucide-react";
+import { FileSearch, Languages, Shield, ArrowUpRight, Sparkles, Target, Rocket } from "lucide-react";
 
 interface ServiceCardProps {
   title: string;
   description: string;
   icon: typeof FileSearch;
+  gradient: string;
+  iconColor: string;
   delay?: number;
-  accent?: boolean;
+  featured?: boolean;
 }
 
-function ServiceCard({ title, description, icon: Icon, delay = 0, accent = false }: ServiceCardProps) {
+function ServiceCard({ title, description, icon: Icon, gradient, iconColor, delay = 0, featured = false }: ServiceCardProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -19,26 +21,27 @@ function ServiceCard({ title, description, icon: Icon, delay = 0, accent = false
       transition={{ duration: 0.6, delay }}
     >
       <Card
-        className={`group p-8 h-full bg-card border-border hover:border-emerald-400/50 transition-all duration-300 relative overflow-visible ${
-          accent ? "border-yellow-500/30" : ""
+        className={`group p-8 h-full bg-card border-border hover:border-teal-400/40 transition-all duration-300 relative overflow-visible ${
+          featured ? "ring-1 ring-amber-400/30" : ""
         }`}
         data-testid={`card-service-${title.toLowerCase().replace(/\s/g, "-")}`}
       >
-        <div className="flex items-start justify-between mb-6">
-          <div className={`p-3 rounded-lg ${accent ? "bg-yellow-500/10" : "bg-emerald-400/10"}`}>
-            <Icon className={`h-6 w-6 ${accent ? "text-yellow-500" : "text-emerald-400"}`} />
+        <div className="flex items-start justify-between gap-4 mb-6">
+          <div className={`p-3 rounded-xl ${gradient}`}>
+            <Icon className={`h-6 w-6 ${iconColor}`} />
           </div>
-          <ArrowUpRight className="h-5 w-5 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          <ArrowUpRight className="h-5 w-5 text-muted-foreground opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
         </div>
 
         <h3 className="text-xl font-semibold text-foreground mb-3">{title}</h3>
         <p className="text-muted-foreground leading-relaxed">{description}</p>
 
-        {accent && (
-          <div className="absolute -top-px -right-px w-20 h-20 overflow-hidden">
-            <div className="absolute top-4 -right-8 w-28 text-center text-xs font-semibold py-1 bg-yellow-500 text-yellow-950 transform rotate-45">
-              Featured
-            </div>
+        {featured && (
+          <div className="absolute -top-3 right-6">
+            <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-gradient-to-r from-amber-500/20 to-orange-500/20 text-amber-300 border border-amber-400/30">
+              <Sparkles className="h-3 w-3" />
+              Most Popular
+            </span>
           </div>
         )}
       </Card>
@@ -49,29 +52,37 @@ function ServiceCard({ title, description, icon: Icon, delay = 0, accent = false
 export default function ServicesGrid() {
   const services = [
     {
-      title: "The Audit",
+      title: "The AI Audit",
       description:
-        "We stress-test your brand on GPT-4, Gemini, and Claude to find errors, hallucinations, and missed opportunities.",
-      icon: FileSearch,
-      accent: true,
+        "Discover exactly what ChatGPT, Gemini, and Claude say about your brand. Get actionable insights to fix errors and amplify wins.",
+      icon: Target,
+      gradient: "bg-gradient-to-br from-amber-500/20 to-orange-500/20",
+      iconColor: "text-amber-400",
+      featured: true,
     },
     {
       title: "Arabic Entity Engineering",
       description:
-        "Schema markup and knowledge graphing optimized for Gulf & Egyptian dialects. Native Arabic AI understanding.",
+        "Native Arabic optimization for Gulf & Egyptian markets. Make AI understand your brand in every dialect.",
       icon: Languages,
+      gradient: "bg-gradient-to-br from-teal-500/20 to-cyan-500/20",
+      iconColor: "text-teal-400",
     },
     {
       title: "Reputation Shield",
       description:
-        "Real-time monitoring of AI sentiment. Know instantly when LLMs are saying the wrong things about your brand.",
+        "24/7 AI sentiment monitoring. Be the first to know when LLMs mention your brand - and what they're saying.",
       icon: Shield,
+      gradient: "bg-gradient-to-br from-violet-500/20 to-purple-500/20",
+      iconColor: "text-violet-400",
     },
   ];
 
   return (
-    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8 bg-background">
-      <div className="max-w-6xl mx-auto">
+    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8 bg-background relative">
+      <div className="absolute inset-0 bg-gradient-to-t from-teal-500/5 via-transparent to-transparent" />
+      
+      <div className="max-w-6xl mx-auto relative">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -79,14 +90,19 @@ export default function ServicesGrid() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
+          <span className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-teal-500/10 border border-teal-400/20 text-teal-300 text-sm font-medium mb-4">
+            <Rocket className="h-4 w-4" />
+            How We Help
+          </span>
           <h2
             className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
             data-testid="text-services-title"
           >
-            Our Services
+            Everything You Need to{" "}
+            <span className="bg-gradient-to-r from-violet-400 to-purple-400 bg-clip-text text-transparent">Win in AI</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Comprehensive solutions to ensure your brand is accurately represented across all AI platforms.
+            From discovery to ongoing protection, we've got your AI presence covered.
           </p>
         </motion.div>
 

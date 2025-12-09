@@ -68,8 +68,11 @@ export default function KnowledgeGraph() {
           const distance = Math.sqrt(dx * dx + dy * dy);
 
           if (distance < connectionDistance) {
-            const opacity = (1 - distance / connectionDistance) * 0.3;
-            ctx.strokeStyle = `rgba(52, 211, 153, ${opacity})`;
+            const opacity = (1 - distance / connectionDistance) * 0.25;
+            const gradient = ctx.createLinearGradient(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+            gradient.addColorStop(0, `rgba(45, 212, 191, ${opacity})`);
+            gradient.addColorStop(1, `rgba(139, 92, 246, ${opacity})`);
+            ctx.strokeStyle = gradient;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(nodes[i].x, nodes[i].y);
@@ -79,15 +82,22 @@ export default function KnowledgeGraph() {
         }
       }
 
-      nodes.forEach((node) => {
+      nodes.forEach((node, index) => {
+        const colors = [
+          "rgba(45, 212, 191, 0.7)",
+          "rgba(139, 92, 246, 0.7)",
+          "rgba(6, 182, 212, 0.7)",
+        ];
+        const color = colors[index % colors.length];
+        
         ctx.beginPath();
         ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(52, 211, 153, 0.6)";
+        ctx.fillStyle = color;
         ctx.fill();
 
         ctx.beginPath();
-        ctx.arc(node.x, node.y, node.radius + 2, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(52, 211, 153, 0.2)";
+        ctx.arc(node.x, node.y, node.radius + 3, 0, Math.PI * 2);
+        ctx.fillStyle = color.replace("0.7", "0.15");
         ctx.fill();
       });
 
