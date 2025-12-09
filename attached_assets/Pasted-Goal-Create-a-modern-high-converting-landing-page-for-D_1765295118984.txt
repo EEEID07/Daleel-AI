@@ -1,0 +1,61 @@
+Goal: Create a modern, high-converting landing page for "Daleel," a tech agency in the MENA region that helps brands optimize their presence on Large Language Models (ChatGPT, Gemini, etc.).
+
+Tech Stack:
+
+React (Vite)
+
+Tailwind CSS (for styling)
+
+Framer Motion (for smooth scroll animations and interaction)
+
+Lucide React (for icons)
+
+Google Fonts (Inter for English, Cairo for Arabic support)
+
+Design System & Vibe:
+
+Theme: "Dark Mode Tech." Deep slate/charcoal backgrounds (bg-slate-950), crisp white text (text-slate-50), and accents of Electric Emerald (text-emerald-400) and Metallic Gold (border-yellow-500) to represent "Wealth + Tech".
+
+Aesthetic: Futuristic but professional. Think "Palantir meets McKinsey." High-end consulting.
+
+Visuals: Use abstract geometric shapes (nodes and networks) to represent Knowledge Graphs.
+
+Page Structure & Content:
+
+Navigation Bar:
+
+Logo text: "DALEEL" (Bold, tracking-wide).
+
+Links: Services, Our Tech, The Audit.
+
+CTA Button: "Check Your Hallucination Score" (Outline style).
+
+Hero Section:
+
+Headline: "Don't Let AI Hallucinate Your Brand."
+
+Subheadline: "The first Generative Engine Optimization (GEO) agency in MENA. We bridge the gap between Arabic Brands and Large Language Models."
+
+Primary CTA: "Get the Reality Check" (Solid Emerald background).
+
+Visual: A subtle animated background of connecting nodes (representing a knowledge graph).
+
+Comparison Section (The "Why"):
+
+Two cards side-by-side comparing "Traditional SEO" vs "Daleel Entity Optimization".
+
+Left Card (SEO): "Optimizes Keywords (Strings). You rank on a list. Old Technology." (Make this look dim/grey).
+
+Right Card (Daleel): "Optimizes Entities (Things). You are the Answer. Knowledge Graph Technology." (Make this glow with an emerald border).
+
+Services Grid (Bento Box Style):
+
+Card 1: "The Audit." Text: "We stress-test your brand on GPT-4, Gemini, and Claude to find errors."
+
+Card 2: "Arabic Entity Engineering." Text: "Schema markup and knowledge graphing optimized for Gulf & Egyptian dialects."
+
+Card 3: "Reputation Shield." Text: "Real-time monitoring of AI sentiment."
+
+Footer:
+
+Simple clean layout with copyright "© 2025 Daleel. Riyadh • Dubai."
