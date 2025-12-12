@@ -38,7 +38,7 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
               onClick={onCtaClick}
               data-testid="button-cta-comparison"
             >
-              Get a demo
+              Schedule a Consultation
             </Button>
           </motion.div>
           

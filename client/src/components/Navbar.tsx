@@ -59,7 +59,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
               onClick={onCtaClick}
               data-testid="button-cta-nav"
             >
-              Get a demo
+              Schedule a Consultation
             </Button>
           </div>
 
@@ -99,7 +99,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
                 onClick={onCtaClick}
                 data-testid="button-cta-mobile"
               >
-                Get a demo
+                Schedule a Consultation
               </Button>
             </div>
           </motion.div>

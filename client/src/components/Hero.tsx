@@ -45,7 +45,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
             onClick={onCtaClick}
             data-testid="button-cta-hero"
           >
-            Get a demo
+            Schedule a Consultation
           </Button>
         </motion.div>
       </div>

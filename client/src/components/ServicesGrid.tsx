@@ -194,7 +194,7 @@ function FeatureBlock({
           onClick={onCtaClick}
           data-testid={`button-cta-${title.toLowerCase()}`}
         >
-          Get a demo
+          Schedule a Consultation
         </Button>
       </div>
       
