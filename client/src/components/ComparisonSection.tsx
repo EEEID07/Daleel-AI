@@ -42,9 +42,7 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
               The shift is happening now
             </h3>
             
-            <p className="text-lg text-muted-foreground mb-6">
-              Traditional search is getting replaced. AI tools like ChatGPT, Gemini, and Mistral are rapidly changing how people in the Gulf discover brands and make decisions.
-            </p>
+            <p className="text-lg text-muted-foreground mb-6">Traditional search is getting replaced. AI tools are rapidly changing how people in MENA discover brands and make decisions.</p>
             
             <p className="text-lg text-muted-foreground mb-8">
               If AI doesn't know your brand accurately, you're invisible to the next generation of customers.
