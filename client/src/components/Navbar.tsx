@@ -4,6 +4,8 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
 
+import Gemini_Generated_Image_5j8i5r5j8i5r5j8i from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i.png";
+
 interface NavbarProps {
   onCtaClick?: () => void;
 }
@@ -32,7 +34,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
             data-testid="link-logo"
           >
             <img 
-              src={logoImage} 
+              src={Gemini_Generated_Image_5j8i5r5j8i5r5j8i} 
               alt="Daleel.AI" 
               className="h-12 w-auto rounded"
             />
@@ -72,7 +74,6 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
           </Button>
         </div>
       </div>
-
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
