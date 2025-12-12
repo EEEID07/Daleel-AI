@@ -211,6 +211,49 @@ function DiagnoseMockup() {
           </div>
         </div>
       </div>
+
+      {/* Deepdive #2: Sample User Query Analysis */}
+      <div className="mt-4 pt-4 border-t border-border/50">
+        <div className="flex items-center gap-2 mb-3">
+          <Search className="h-5 w-5 text-[#0F4C81]" />
+          <span className="text-sm font-medium text-foreground">Deepdive #2 on Regional Challenger Airline: Sample User Query Analysis</span>
+        </div>
+        
+        {/* Header row */}
+        <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-semibold text-muted-foreground border-b border-border/50 mb-2">
+          <div className="col-span-4">User Query</div>
+          <div className="col-span-2 text-center">AI Recommendation</div>
+          <div className="col-span-6">Why You Lost the Customer</div>
+        </div>
+        
+        <div className="space-y-1.5">
+          {/* Query 1 - Won */}
+          <div className="grid grid-cols-12 gap-2 px-2 py-2 rounded-md bg-emerald-500/10 border border-emerald-500/30 items-start">
+            <div className="col-span-4">
+              <span className="text-[8px] text-foreground/90 leading-none italic">"Best airline for business trip to London"</span>
+            </div>
+            <div className="col-span-2 text-center">
+              <span className="text-[9px] font-semibold text-emerald-600">✓ Your Airline</span>
+            </div>
+            <div className="col-span-6">
+              <span className="text-[8px] text-foreground/90 leading-none">AI matched "Business" + "Privacy" to your brand perfectly.</span>
+            </div>
+          </div>
+          
+          {/* Query 2 - Lost */}
+          <div className="grid grid-cols-12 gap-2 px-2 py-2 rounded-md bg-rose-500/10 border border-rose-500/30 items-start">
+            <div className="col-span-4">
+              <span className="text-[8px] text-foreground/90 leading-none italic">"Best airline for family of 4 to Bangkok"</span>
+            </div>
+            <div className="col-span-2 text-center">
+              <span className="text-[9px] font-semibold text-rose-600">✗ Competitor</span>
+            </div>
+            <div className="col-span-6">
+              <span className="text-[8px] text-foreground/90 leading-none">AI didn't find data on your "Kids Meals" or "Nanny Service," so it recommended a competitor with better family metadata.</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
