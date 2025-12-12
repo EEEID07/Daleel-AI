@@ -83,8 +83,8 @@ export default function ComparisonSection() {
                       />
                       
                       {/* Traditional Search label on the left */}
-                      <text x="5" y="48" fill="#6B7280" fontSize="10" fontWeight="500">Traditional Search</text>
-                      <text x="5" y="61" fill="#6B7280" fontSize="9">(e.g., Google)</text>
+                      <text x="30" y="48" fill="#6B7280" fontSize="11" fontWeight="500">Traditional Search</text>
+                      <text x="30" y="62" fill="#6B7280" fontSize="10">(e.g., Google)</text>
                       
                       {/* Traditional Search line (90% -> 71% -> 48% -> 30%) - Grey */}
                       <path
@@ -106,8 +106,8 @@ export default function ComparisonSection() {
                       <text x="435" y="138" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">30%</text>
                       
                       {/* AI Search label on the left */}
-                      <text x="5" y="138" fill="#0F4C81" fontSize="10" fontWeight="500">AI Search</text>
-                      <text x="5" y="151" fill="#0F4C81" fontSize="9">(e.g., ChatGPT)</text>
+                      <text x="30" y="138" fill="#0F4C81" fontSize="11" fontWeight="500">AI Search</text>
+                      <text x="30" y="152" fill="#0F4C81" fontSize="10">(e.g., ChatGPT)</text>
                       
                       {/* AI Search line (10% -> 29% -> 52% -> 70%) - Blue */}
                       <path
