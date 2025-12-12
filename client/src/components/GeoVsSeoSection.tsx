@@ -1,6 +1,16 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 
 export default function GeoVsSeoSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"]
+  });
+  
+  const y = useTransform(scrollYProgress, [0, 1], [60, -60]);
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
+
   const comparisonData = [
     {
       feature: "The Goal",
@@ -29,14 +39,37 @@ export default function GeoVsSeoSection() {
     }
   ];
 
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1,
+        delayChildren: 0.3
+      }
+    }
+  };
+
+  const rowVariants = {
+    hidden: { opacity: 0, x: -20 },
+    visible: { 
+      opacity: 1, 
+      x: 0,
+      transition: { duration: 0.5, ease: "easeOut" }
+    }
+  };
+
   return (
-    <section id="geo-vs-seo" className="py-24 px-4 sm:px-6 lg:px-8 bg-background">
-      <div className="max-w-6xl mx-auto">
+    <section ref={sectionRef} id="geo-vs-seo" className="py-24 px-4 sm:px-6 lg:px-8 bg-background overflow-hidden">
+      <motion.div 
+        className="max-w-6xl mx-auto"
+        style={{ y, opacity }}
+      >
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-center mb-16"
         >
           <h2
@@ -49,10 +82,10 @@ export default function GeoVsSeoSection() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
           className="rounded-xl border border-border bg-card overflow-visible relative mt-4"
         >
           {/* Header row */}
@@ -73,8 +106,9 @@ export default function GeoVsSeoSection() {
           
           {/* Data rows */}
           {comparisonData.map((row, index) => (
-            <div 
-              key={index} 
+            <motion.div 
+              key={index}
+              variants={rowVariants}
               className={`grid grid-cols-12 ${index !== comparisonData.length - 1 ? 'border-b border-border' : ''}`}
             >
               <div className="col-span-3 p-4 border-r border-border bg-muted/20">
@@ -86,10 +120,10 @@ export default function GeoVsSeoSection() {
               <div className={`col-span-5 p-4 bg-[#0F4C81]/10 border-l-2 border-r-2 border-[#0F4C81] ${index === comparisonData.length - 1 ? 'border-b-2 rounded-br-lg' : ''}`}>
                 <span className="text-foreground text-sm">{row.geo}</span>
               </div>
-            </div>
+            </motion.div>
           ))}
         </motion.div>
-      </div>
+      </motion.div>
     </section>
   );
 }
