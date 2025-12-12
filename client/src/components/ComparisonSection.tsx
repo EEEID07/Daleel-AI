@@ -62,33 +62,33 @@ export default function ComparisonSection() {
                 
                 <div className="flex-1 flex flex-col justify-center">
                   <div className="relative h-56">
-                    <svg className="w-full h-full" viewBox="0 0 400 220" fill="none">
+                    <svg className="w-full h-full" viewBox="0 0 480 220" fill="none">
                       {/* Grid lines */}
-                      <path d="M 50 40 L 360 40" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
-                      <path d="M 50 80 L 360 80" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
-                      <path d="M 50 120 L 360 120" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
-                      <path d="M 50 160 L 360 160" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 130 40 L 440 40" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 130 80 L 440 80" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 130 120 L 440 120" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 130 160 L 440 160" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
                       
                       {/* X-axis labels */}
-                      <text x="70" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2024</text>
-                      <text x="165" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2026</text>
-                      <text x="260" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2028</text>
-                      <text x="355" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2030</text>
+                      <text x="150" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2024</text>
+                      <text x="245" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2026</text>
+                      <text x="340" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2028</text>
+                      <text x="435" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2030</text>
                       
                       {/* Area fill for AI Search */}
                       <path
-                        d="M 70 148 L 165 125 L 260 86 L 355 60 L 355 170 L 70 170 Z"
+                        d="M 150 148 L 245 125 L 340 86 L 435 60 L 435 170 L 150 170 Z"
                         fill="#0F4C81"
                         opacity="0.1"
                       />
                       
                       {/* Traditional Search label on the left */}
-                      <text x="5" y="36" fill="#6B7280" fontSize="9" fontWeight="500">Traditional Search</text>
-                      <text x="5" y="47" fill="#6B7280" fontSize="8">(e.g., Google)</text>
+                      <text x="5" y="48" fill="#6B7280" fontSize="10" fontWeight="500">Traditional Search</text>
+                      <text x="5" y="61" fill="#6B7280" fontSize="9">(e.g., Google)</text>
                       
                       {/* Traditional Search line (90% -> 71% -> 48% -> 30%) - Grey */}
                       <path
-                        d="M 70 52 L 165 75 L 260 98 L 355 122"
+                        d="M 150 52 L 245 75 L 340 98 L 435 122"
                         stroke="#9CA3AF"
                         strokeWidth="3"
                         fill="none"
@@ -96,22 +96,22 @@ export default function ComparisonSection() {
                         strokeLinejoin="round"
                       />
                       {/* Traditional Search data points and labels */}
-                      <circle cx="70" cy="52" r="6" fill="#9CA3AF" />
-                      <text x="70" y="38" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">90%</text>
-                      <circle cx="165" cy="75" r="6" fill="#9CA3AF" />
-                      <text x="165" y="61" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">71%</text>
-                      <circle cx="260" cy="98" r="6" fill="#9CA3AF" />
-                      <text x="280" y="98" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="start">48%</text>
-                      <circle cx="355" cy="122" r="6" fill="#9CA3AF" />
-                      <text x="355" y="138" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">30%</text>
+                      <circle cx="150" cy="52" r="6" fill="#9CA3AF" />
+                      <text x="150" y="38" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">90%</text>
+                      <circle cx="245" cy="75" r="6" fill="#9CA3AF" />
+                      <text x="245" y="61" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">71%</text>
+                      <circle cx="340" cy="98" r="6" fill="#9CA3AF" />
+                      <text x="360" y="98" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="start">48%</text>
+                      <circle cx="435" cy="122" r="6" fill="#9CA3AF" />
+                      <text x="435" y="138" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">30%</text>
                       
                       {/* AI Search label on the left */}
-                      <text x="5" y="138" fill="#0F4C81" fontSize="9" fontWeight="500">AI Search</text>
-                      <text x="5" y="149" fill="#0F4C81" fontSize="8">(e.g., ChatGPT)</text>
+                      <text x="5" y="138" fill="#0F4C81" fontSize="10" fontWeight="500">AI Search</text>
+                      <text x="5" y="151" fill="#0F4C81" fontSize="9">(e.g., ChatGPT)</text>
                       
                       {/* AI Search line (10% -> 29% -> 52% -> 70%) - Blue */}
                       <path
-                        d="M 70 148 L 165 125 L 260 86 L 355 60"
+                        d="M 150 148 L 245 125 L 340 86 L 435 60"
                         stroke="#0F4C81"
                         strokeWidth="3"
                         fill="none"
@@ -119,14 +119,14 @@ export default function ComparisonSection() {
                         strokeLinejoin="round"
                       />
                       {/* AI Search data points and labels */}
-                      <circle cx="70" cy="148" r="6" fill="#0F4C81" />
-                      <text x="70" y="164" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">10%</text>
-                      <circle cx="165" cy="125" r="6" fill="#0F4C81" />
-                      <text x="165" y="141" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">29%</text>
-                      <circle cx="260" cy="86" r="6" fill="#0F4C81" />
-                      <text x="240" y="80" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="end">52%</text>
-                      <circle cx="355" cy="60" r="6" fill="#0F4C81" />
-                      <text x="355" y="46" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">70%</text>
+                      <circle cx="150" cy="148" r="6" fill="#0F4C81" />
+                      <text x="150" y="164" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">10%</text>
+                      <circle cx="245" cy="125" r="6" fill="#0F4C81" />
+                      <text x="245" y="141" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">29%</text>
+                      <circle cx="340" cy="86" r="6" fill="#0F4C81" />
+                      <text x="320" y="80" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="end">52%</text>
+                      <circle cx="435" cy="60" r="6" fill="#0F4C81" />
+                      <text x="435" y="46" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">70%</text>
                     </svg>
                   </div>
                   
