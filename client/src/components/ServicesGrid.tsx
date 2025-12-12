@@ -100,38 +100,38 @@ function DiagnoseMockup() {
   ];
 
   return (
-    <div className="rounded-lg bg-muted/50 border border-border/50 p-3">
-      <div className="flex items-center gap-2 mb-2">
-        <Target className="h-4 w-4 text-[#0F4C81]" />
-        <span className="text-xs font-medium text-foreground">AI Visibility Benchmark</span>
+    <div className="rounded-lg bg-muted/50 border border-border/50 p-4">
+      <div className="flex items-center gap-2 mb-3">
+        <Target className="h-5 w-5 text-[#0F4C81]" />
+        <span className="text-sm font-medium text-foreground">AI Visibility Benchmark</span>
       </div>
       
       {/* Header row */}
-      <div className="grid grid-cols-12 gap-1 px-2 py-1 text-[8px] font-medium text-muted-foreground border-b border-border/50 mb-1">
+      <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-semibold text-muted-foreground border-b border-border/50 mb-2">
         <div className="col-span-3">Company</div>
         <div className="col-span-1 text-center">Score</div>
         <div className="col-span-2">Sentiment</div>
         <div className="col-span-6">Risk Factor</div>
       </div>
       
-      <div className="space-y-1">
+      <div className="space-y-1.5">
         {diagnoseData.map((item, index) => (
           <div 
             key={index}
-            className={`grid grid-cols-12 gap-1 px-2 py-1.5 rounded-md ${item.bgColor} border ${item.borderColor} items-start`}
+            className={`grid grid-cols-12 gap-2 px-2 py-2 rounded-md ${item.bgColor} border ${item.borderColor} items-start`}
           >
-            <div className="col-span-3 flex items-center gap-1">
-              <div className={`h-1.5 w-1.5 rounded-full ${item.dotColor} flex-shrink-0 mt-0.5`} />
-              <span className="text-[7px] font-medium text-foreground leading-tight">{item.company}</span>
+            <div className="col-span-3 flex items-center gap-1.5">
+              <div className={`h-2 w-2 rounded-full ${item.dotColor} flex-shrink-0`} />
+              <span className="text-[9px] font-semibold text-foreground leading-snug">{item.company}</span>
             </div>
             <div className="col-span-1 text-center">
-              <span className={`text-[9px] font-bold ${item.scoreColor}`}>{item.score}</span>
+              <span className={`text-xs font-bold ${item.scoreColor}`}>{item.score}</span>
             </div>
             <div className="col-span-2">
-              <span className="text-[6px] text-muted-foreground italic leading-tight">"{item.sentiment}"</span>
+              <span className="text-[8px] text-muted-foreground italic leading-snug">"{item.sentiment}"</span>
             </div>
             <div className="col-span-6">
-              <span className="text-[6px] text-foreground/80 leading-tight">{item.risk}</span>
+              <span className="text-[8px] text-foreground/90 leading-none">{item.risk}</span>
             </div>
           </div>
         ))}
