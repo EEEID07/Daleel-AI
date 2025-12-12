@@ -354,7 +354,7 @@ function OptimizeMockup() {
     <div className="rounded-lg bg-muted/50 border border-border/50 p-4">
       <div className="flex items-center gap-2 mb-3">
         <Rocket className="h-5 w-5 text-[#0F4C81]" />
-        <span className="text-sm font-medium text-foreground">GEO Action Plan</span>
+        <span className="text-sm font-medium text-foreground">AEO Action Plan</span>
       </div>
       
       <div className="space-y-3">
@@ -567,7 +567,7 @@ export default function ServicesGrid() {
             data-testid="text-services-title"
           >How we help</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            End-to-end GEO for MENA brands
+            End-to-end AEO for MENA brands
           </p>
         </motion.div>
 

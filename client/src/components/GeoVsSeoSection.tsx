@@ -76,9 +76,9 @@ export default function GeoVsSeoSection() {
             className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
             data-testid="text-geo-seo-title"
           >
-            GEO vs. SEO
+            AEO vs. SEO
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Traditional Search Engine Optimization (SEO) optimizes for search engines. Generative Engine Optimization (GEO) optimizes for AI — the new way customers discover brands.</p>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Traditional Search Engine Optimization (SEO) optimizes for search engines. Answer Engine Optimization (AEO) optimizes for AI — the new way customers discover brands.</p>
         </motion.div>
 
         <motion.div
@@ -100,7 +100,7 @@ export default function GeoVsSeoSection() {
               <div className="absolute -top-3 right-4 px-3 py-1 bg-[#0F4C81] text-white text-xs font-semibold rounded-full">
                 WHAT WE OFFER
               </div>
-              <span className="font-semibold text-[#0F4C81]">GEO (The New Way)</span>
+              <span className="font-semibold text-[#0F4C81]">AEO (The New Way)</span>
             </div>
           </div>
           

@@ -13,7 +13,7 @@ export default function Footer() {
               data-testid="img-footer-logo"
             />
             <span className="text-sm text-accent-foreground/80">
-              MENA's First GEO Agency
+              MENA's First AEO Agency
             </span>
           </div>
 
@@ -30,7 +30,7 @@ export default function Footer() {
               className="hover:text-accent-foreground transition-colors"
               data-testid="link-footer-geo-vs-seo"
             >
-              GEO vs. SEO
+              AEO vs. SEO
             </a>
             <a
               href="#why-now"

@@ -11,7 +11,7 @@ export default function Navbar() {
 
   const navLinks = [
     { label: "How we help", href: "#how-we-help" },
-    { label: "GEO vs. SEO", href: "#geo-vs-seo" },
+    { label: "AEO vs. SEO", href: "#geo-vs-seo" },
     { label: "Why now", href: "#why-now" },
   ];
 
