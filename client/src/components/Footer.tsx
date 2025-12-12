@@ -1,4 +1,4 @@
-import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
+import logoImage from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i_1765557423032.png";
 
 export default function Footer() {
   return (
