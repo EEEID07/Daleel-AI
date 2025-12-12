@@ -4,25 +4,15 @@ import ServicesGrid from "@/components/ServicesGrid";
 import GeoVsSeoSection from "@/components/GeoVsSeoSection";
 import ComparisonSection from "@/components/ComparisonSection";
 import Footer from "@/components/Footer";
-import { useToast } from "@/hooks/use-toast";
 
 export default function Home() {
-  const { toast } = useToast();
-
-  const handleCtaClick = () => {
-    toast({
-      title: "Coming Soon",
-      description: "The Daleel demo is launching soon. Stay tuned!",
-    });
-  };
-
   return (
     <div className="min-h-screen bg-background">
-      <Navbar onCtaClick={handleCtaClick} />
+      <Navbar />
       <main>
-        <Hero onCtaClick={handleCtaClick} />
+        <Hero />
         <div className="bg-muted">
-          <ServicesGrid onCtaClick={handleCtaClick} />
+          <ServicesGrid />
         </div>
         <GeoVsSeoSection />
         <div className="bg-muted">

@@ -4,11 +4,9 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i_1765557423032.png";
 
-interface NavbarProps {
-  onCtaClick?: () => void;
-}
+const CALENDLY_URL = "https://calendly.com/eddyeeid/30min";
 
-export default function Navbar({ onCtaClick }: NavbarProps) {
+export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
@@ -55,10 +53,12 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
           <div className="hidden md:block">
             <Button
               variant="default"
-              onClick={onCtaClick}
+              asChild
               data-testid="button-cta-nav"
             >
-              Schedule a Consultation
+              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+                Schedule a Consultation
+              </a>
             </Button>
           </div>
 
@@ -96,10 +96,12 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
               <Button
                 variant="default"
                 className="w-full"
-                onClick={onCtaClick}
+                asChild
                 data-testid="button-cta-mobile"
               >
-                Schedule a Consultation
+                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+                  Schedule a Consultation
+                </a>
               </Button>
             </div>
           </motion.div>

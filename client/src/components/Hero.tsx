@@ -2,11 +2,9 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Target, Rocket, BarChart3 } from "lucide-react";
 
-interface HeroProps {
-  onCtaClick?: () => void;
-}
+const CALENDLY_URL = "https://calendly.com/eddyeeid/30min";
 
-export default function Hero({ onCtaClick }: HeroProps) {
+export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center pt-24 pb-16 px-4">
       <div className="max-w-4xl mx-auto text-center">
@@ -43,10 +41,12 @@ export default function Hero({ onCtaClick }: HeroProps) {
             size="lg"
             variant="default"
             className="font-semibold px-8 py-6 text-lg shadow-lg"
-            onClick={onCtaClick}
+            asChild
             data-testid="button-cta-hero"
           >
-            Schedule a Consultation
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+              Schedule a Consultation
+            </a>
           </Button>
         </motion.div>
       </div>

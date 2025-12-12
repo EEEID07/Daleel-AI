@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Target, Rocket, BarChart3, Sparkles, Search } from "lucide-react";
 
+const CALENDLY_URL = "https://calendly.com/eddyeeid/30min";
+
 interface FeatureBlockProps {
   title: string;
   description: string;
@@ -12,7 +14,6 @@ interface FeatureBlockProps {
   delay?: number;
   comingSoon?: boolean;
   mockupType: "diagnose" | "optimize" | "monitor";
-  onCtaClick?: () => void;
 }
 
 function DiagnoseMockup() {
@@ -415,8 +416,7 @@ function FeatureBlock({
   reverse = false, 
   delay = 0,
   comingSoon = false,
-  mockupType,
-  onCtaClick
+  mockupType
 }: FeatureBlockProps) {
   return (
     <motion.div
@@ -457,10 +457,12 @@ function FeatureBlock({
         <Button
           variant="outline"
           className="border-border text-foreground"
-          onClick={onCtaClick}
+          asChild
           data-testid={`button-cta-${title.toLowerCase()}`}
         >
-          Schedule a Consultation
+          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            Schedule a Consultation
+          </a>
         </Button>
       </div>
       
@@ -477,11 +479,7 @@ function FeatureBlock({
   );
 }
 
-interface ServicesGridProps {
-  onCtaClick?: () => void;
-}
-
-export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
+export default function ServicesGrid() {
   const features = [
     {
       title: "Diagnoze",
@@ -536,7 +534,6 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
               key={feature.title}
               {...feature}
               delay={index * 0.1}
-              onCtaClick={onCtaClick}
             />
           ))}
         </div>
