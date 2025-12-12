@@ -374,7 +374,7 @@ function MonitorMockup() {
           <div className="h-3 w-24 rounded bg-muted/80" />
         </div>
         <div className="px-2 py-1 rounded-full bg-primary/20 border border-primary/30">
-          <span className="text-xs text-primary">Coming Soon</span>
+          <span className="text-xs text-muted-foreground">Coming Soon</span>
         </div>
       </div>
       
@@ -432,7 +432,7 @@ function FeatureBlock({
             <Icon className="h-5 w-5 text-white" />
           </div>
           {comingSoon && (
-            <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30">
+            <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-primary/20 text-muted-foreground border border-primary/30">
               <Sparkles className="h-3 w-3" />
               Coming Soon
             </span>
