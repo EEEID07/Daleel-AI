@@ -220,7 +220,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
     {
       title: "Diagnose",
       description: "See your brand through the eyes of the AI.",
-      subtext: "We benchmark your visibility and accuracy against key competitors on ChatGPT, Gemini, and Mistral.",
+      subtext: "We benchmark your visibility and accuracy against key competitors on AI search tools like ChatGPT, Perplexity and Gemini.",
       icon: Target,
       iconBg: "bg-accent",
       mockupType: "diagnose" as const,
