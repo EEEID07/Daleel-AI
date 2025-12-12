@@ -7,10 +7,11 @@ Daleel is a landing page for MENA's first Generative Engine Optimization (GEO) a
 ## Recent Changes (December 2024)
 
 - **Redesigned to match Telepathic.com style**: Clean, minimal, professional aesthetic
-- **Hero section**: Single CTA ("Get a demo"), gradient headline, dashboard mockup visualization
+- **New color theme**: Deep Ocean Blue (#0F4C81) header/footer, Soft Cloud Gray (#F5F7FA) background, Sunflower Yellow (#FFD166) CTAs
+- **Hero section**: Single CTA ("Get a demo"), accent-colored headline, dashboard mockup visualization
 - **Services section**: Alternating left/right layout for Diagnose, Optimize, Monitor features
 - **Monitor feature**: Marked as "Coming Soon" with badge
-- **Simplified navbar/footer**: Minimal design with essential links only
+- **Simplified navbar/footer**: Deep Ocean Blue with white text, minimal design
 
 ## User Preferences
 

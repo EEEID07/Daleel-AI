@@ -22,12 +22,12 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-accent text-accent-foreground border-b border-accent/80">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-4 h-16">
           <a
             href="#"
-            className="text-xl font-bold tracking-wide text-foreground"
+            className="text-xl font-bold tracking-wide text-accent-foreground"
             data-testid="link-logo"
           >
             daleel
@@ -38,7 +38,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                className="text-sm text-accent-foreground/80 hover:text-accent-foreground transition-colors"
                 data-testid={`link-nav-${link.label.toLowerCase().replace(/\s/g, "-")}`}
               >
                 {link.label}
@@ -48,7 +48,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
 
           <div className="hidden md:block">
             <Button
-              className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white"
+              variant="default"
               onClick={onCtaClick}
               data-testid="button-cta-nav"
             >
@@ -59,7 +59,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="md:hidden text-accent-foreground hover:bg-accent-foreground/10"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             data-testid="button-mobile-menu"
           >
@@ -74,21 +74,22 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-background border-b border-border"
+            className="md:hidden bg-accent border-b border-accent/80"
           >
             <div className="px-4 py-4 space-y-3">
               {navLinks.map((link) => (
                 <button
                   key={link.href}
                   onClick={() => handleNavClick(link.href)}
-                  className="block w-full text-left text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
+                  className="block w-full text-left text-sm text-accent-foreground/80 hover:text-accent-foreground transition-colors py-2"
                   data-testid={`link-mobile-nav-${link.label.toLowerCase().replace(/\s/g, "-")}`}
                 >
                   {link.label}
                 </button>
               ))}
               <Button
-                className="w-full bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white"
+                variant="default"
+                className="w-full"
                 onClick={onCtaClick}
                 data-testid="button-cta-mobile"
               >

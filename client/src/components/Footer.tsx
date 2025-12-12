@@ -1,31 +1,31 @@
 export default function Footer() {
   return (
-    <footer className="py-12 px-4 sm:px-6 lg:px-8 border-t border-border">
+    <footer className="py-12 px-4 sm:px-6 lg:px-8 bg-accent text-accent-foreground">
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <span
-              className="text-lg font-bold tracking-wide text-foreground"
+              className="text-lg font-bold tracking-wide"
               data-testid="text-footer-logo"
             >
               daleel
             </span>
-            <span className="text-sm text-muted-foreground">
+            <span className="text-sm text-accent-foreground/80">
               MENA's First GEO Agency
             </span>
           </div>
 
-          <div className="flex items-center gap-6 text-sm text-muted-foreground">
+          <div className="flex items-center gap-6 text-sm text-accent-foreground/80">
             <a
               href="#services"
-              className="hover:text-foreground transition-colors"
+              className="hover:text-accent-foreground transition-colors"
               data-testid="link-footer-services"
             >
               How it works
             </a>
             <a
               href="#comparison"
-              className="hover:text-foreground transition-colors"
+              className="hover:text-accent-foreground transition-colors"
               data-testid="link-footer-tech"
             >
               Why now
@@ -33,9 +33,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-border/50 text-center sm:text-left">
+        <div className="mt-8 pt-8 border-t border-accent-foreground/20 text-center sm:text-left">
           <p
-            className="text-sm text-muted-foreground"
+            className="text-sm text-accent-foreground/70"
             data-testid="text-footer-copyright"
           >
             © 2025 Daleel. Riyadh • Dubai

@@ -34,7 +34,7 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
             </p>
             
             <Button
-              className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white"
+              variant="default"
               onClick={onCtaClick}
               data-testid="button-cta-comparison"
             >
@@ -52,7 +52,7 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
             <div className="aspect-[4/3] rounded-xl overflow-hidden border border-border shadow-lg bg-card p-6">
               <div className="w-full h-full flex flex-col">
                 <div className="flex items-center gap-2 mb-4">
-                  <TrendingDown className="h-5 w-5 text-rose-400" />
+                  <TrendingDown className="h-5 w-5 text-rose-500 dark:text-rose-400" />
                   <span className="text-sm text-muted-foreground">Search behavior shift</span>
                 </div>
                 
@@ -71,18 +71,11 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
                       
                       <path
                         d="M 20 140 Q 100 135 150 120 Q 200 100 250 70 Q 300 40 380 15"
-                        stroke="url(#gradient)"
+                        stroke="hsl(var(--accent))"
                         strokeWidth="3"
                         fill="none"
                       />
-                      <text x="300" y="30" fill="hsl(172, 66%, 50%)" fontSize="10" fontWeight="600">AI Search</text>
-                      
-                      <defs>
-                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                          <stop offset="0%" stopColor="hsl(172, 66%, 50%)" />
-                          <stop offset="100%" stopColor="hsl(192, 91%, 54%)" />
-                        </linearGradient>
-                      </defs>
+                      <text x="300" y="30" fill="hsl(var(--accent))" fontSize="10" fontWeight="600">AI Search</text>
                     </svg>
                   </div>
                   
@@ -92,7 +85,7 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
                       <div className="text-xs text-muted-foreground">of Gen Z use ChatGPT for search</div>
                     </div>
                     <div className="p-3 rounded-lg bg-muted/50 border border-border/50 text-center">
-                      <div className="text-2xl font-bold text-teal-400">2025</div>
+                      <div className="text-2xl font-bold text-accent">2025</div>
                       <div className="text-xs text-muted-foreground">AI search becomes mainstream</div>
                     </div>
                   </div>

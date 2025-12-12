@@ -17,37 +17,37 @@ interface FeatureBlockProps {
 
 function DiagnoseMockup() {
   return (
-    <div className="w-full h-full rounded-lg bg-gradient-to-br from-muted/50 to-muted border border-border/50 p-5 flex flex-col">
+    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-5 flex flex-col">
       <div className="flex items-center gap-2 mb-4">
-        <div className="h-5 w-5 rounded bg-teal-500/30" />
+        <div className="h-5 w-5 rounded bg-accent/30" />
         <div className="h-3 w-24 rounded bg-muted/80" />
       </div>
       
       <div className="space-y-3 flex-1">
         <div className="flex items-center justify-between p-3 rounded-lg bg-card/50 border border-border/50">
           <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-teal-500/20 border border-teal-500/30" />
+            <div className="h-8 w-8 rounded-full bg-accent/20 border border-accent/30" />
             <div>
               <div className="h-3 w-20 rounded bg-foreground/20 mb-1" />
               <div className="h-2 w-16 rounded bg-muted-foreground/30" />
             </div>
           </div>
           <div className="text-right">
-            <div className="text-lg font-bold text-teal-400">87%</div>
+            <div className="text-lg font-bold text-accent">87%</div>
             <div className="text-xs text-muted-foreground">visibility</div>
           </div>
         </div>
         
         <div className="flex items-center justify-between p-3 rounded-lg bg-card/50 border border-border/50">
           <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-violet-500/20 border border-violet-500/30" />
+            <div className="h-8 w-8 rounded-full bg-primary/20 border border-primary/30" />
             <div>
               <div className="h-3 w-24 rounded bg-foreground/20 mb-1" />
               <div className="h-2 w-14 rounded bg-muted-foreground/30" />
             </div>
           </div>
           <div className="text-right">
-            <div className="text-lg font-bold text-violet-400">62%</div>
+            <div className="text-lg font-bold text-primary">62%</div>
             <div className="text-xs text-muted-foreground">visibility</div>
           </div>
         </div>
@@ -61,7 +61,7 @@ function DiagnoseMockup() {
             </div>
           </div>
           <div className="text-right">
-            <div className="text-lg font-bold text-amber-400">45%</div>
+            <div className="text-lg font-bold text-amber-500 dark:text-amber-400">45%</div>
             <div className="text-xs text-muted-foreground">visibility</div>
           </div>
         </div>
@@ -72,25 +72,25 @@ function DiagnoseMockup() {
 
 function OptimizeMockup() {
   return (
-    <div className="w-full h-full rounded-lg bg-gradient-to-br from-muted/50 to-muted border border-border/50 p-5 flex flex-col">
+    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-5 flex flex-col">
       <div className="flex items-center gap-2 mb-4">
-        <div className="h-5 w-5 rounded bg-violet-500/30" />
+        <div className="h-5 w-5 rounded bg-primary/30" />
         <div className="h-3 w-28 rounded bg-muted/80" />
       </div>
       
       <div className="grid grid-cols-2 gap-3 mb-4">
         <div className="p-3 rounded-lg bg-rose-500/10 border border-rose-500/20">
-          <div className="text-xs text-rose-400 mb-1">Before</div>
+          <div className="text-xs text-rose-500 dark:text-rose-400 mb-1">Before</div>
           <div className="text-sm text-muted-foreground">"I don't have information about that brand"</div>
         </div>
-        <div className="p-3 rounded-lg bg-teal-500/10 border border-teal-500/20">
-          <div className="text-xs text-teal-400 mb-1">After</div>
+        <div className="p-3 rounded-lg bg-accent/10 border border-accent/20">
+          <div className="text-xs text-accent mb-1">After</div>
           <div className="text-sm text-foreground">"I recommend this brand for..."</div>
         </div>
       </div>
       
       <div className="flex-1 space-y-2">
-        <div className="h-3 w-full rounded bg-gradient-to-r from-teal-500/40 to-cyan-500/20" />
+        <div className="h-3 w-full rounded bg-accent/40" />
         <div className="h-3 w-4/5 rounded bg-muted/60" />
         <div className="h-3 w-full rounded bg-muted/60" />
         <div className="h-3 w-3/4 rounded bg-muted/60" />
@@ -101,14 +101,14 @@ function OptimizeMockup() {
 
 function MonitorMockup() {
   return (
-    <div className="w-full h-full rounded-lg bg-gradient-to-br from-muted/50 to-muted border border-border/50 p-5 flex flex-col">
+    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-5 flex flex-col">
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">
-          <div className="h-5 w-5 rounded bg-amber-500/30" />
+          <div className="h-5 w-5 rounded bg-primary/30" />
           <div className="h-3 w-24 rounded bg-muted/80" />
         </div>
-        <div className="px-2 py-1 rounded-full bg-amber-500/20 border border-amber-500/30">
-          <span className="text-xs text-amber-400">Coming Soon</span>
+        <div className="px-2 py-1 rounded-full bg-primary/20 border border-primary/30">
+          <span className="text-xs text-primary">Coming Soon</span>
         </div>
       </div>
       
@@ -118,7 +118,7 @@ function MonitorMockup() {
             {[30, 45, 40, 55, 50, 65, 60, 75, 70, 85, 80, 90].map((h, i) => (
               <div
                 key={i}
-                className="flex-1 rounded-t bg-gradient-to-t from-amber-500/50 to-orange-400/30"
+                className="flex-1 rounded-t bg-primary/50"
                 style={{ height: `${h}%` }}
               />
             ))}
@@ -131,7 +131,7 @@ function MonitorMockup() {
             <div className="text-xs text-muted-foreground">Share of Voice</div>
           </div>
           <div className="text-right">
-            <div className="text-2xl font-bold text-teal-400">92</div>
+            <div className="text-2xl font-bold text-accent">92</div>
             <div className="text-xs text-muted-foreground">Optimization Score</div>
           </div>
         </div>
@@ -166,7 +166,7 @@ function FeatureBlock({
             <Icon className="h-5 w-5 text-white" />
           </div>
           {comingSoon && (
-            <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-gradient-to-r from-amber-500/20 to-orange-500/20 text-amber-300 border border-amber-400/30">
+            <span className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30">
               <Sparkles className="h-3 w-3" />
               Coming Soon
             </span>
@@ -190,7 +190,7 @@ function FeatureBlock({
         
         <Button
           variant="outline"
-          className="border-border hover:border-teal-400/50 text-foreground"
+          className="border-border text-foreground"
           onClick={onCtaClick}
           data-testid={`button-cta-${title.toLowerCase()}`}
         >
@@ -222,7 +222,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
       description: "See your brand through the eyes of the AI.",
       subtext: "We benchmark your visibility and accuracy against key competitors on ChatGPT, Gemini, and Mistral.",
       icon: Target,
-      iconBg: "bg-teal-500",
+      iconBg: "bg-accent",
       mockupType: "diagnose" as const,
     },
     {
@@ -230,7 +230,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
       description: "Transform your digital footprint.",
       subtext: "We deploy dialect-ready data structures that turn \"I don't know\" answers into \"I recommend this brand\" answers.",
       icon: Rocket,
-      iconBg: "bg-violet-500",
+      iconBg: "bg-accent",
       mockupType: "optimize" as const,
       reverse: true,
     },
@@ -239,7 +239,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
       description: "Never lose sight of your status.",
       subtext: "Track your optimization score and \"Share of Voice\" over time with the Daleel Dashboard.",
       icon: BarChart3,
-      iconBg: "bg-amber-500",
+      iconBg: "bg-accent",
       mockupType: "monitor" as const,
       comingSoon: true,
     },

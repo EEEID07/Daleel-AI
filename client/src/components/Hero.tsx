@@ -19,7 +19,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
             data-testid="text-hero-headline"
           >
             Make AI your brand's{" "}
-            <span className="bg-gradient-to-r from-teal-400 via-cyan-400 to-teal-400 bg-clip-text text-transparent">
+            <span className="text-accent">
               most powerful advocate
             </span>
           </h1>
@@ -43,7 +43,8 @@ export default function Hero({ onCtaClick }: HeroProps) {
         >
           <Button
             size="lg"
-            className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white font-semibold px-8 py-6 text-lg shadow-lg shadow-teal-500/25"
+            variant="default"
+            className="font-semibold px-8 py-6 text-lg shadow-lg"
             onClick={onCtaClick}
             data-testid="button-cta-hero"
           >
@@ -58,10 +59,10 @@ export default function Hero({ onCtaClick }: HeroProps) {
         transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
         className="mt-16 w-full max-w-5xl mx-auto px-4"
       >
-        <div className="relative rounded-xl overflow-hidden border border-border shadow-2xl shadow-teal-500/10">
-          <div className="aspect-[16/9] bg-gradient-to-br from-card via-card to-muted flex items-center justify-center">
+        <div className="relative rounded-xl overflow-hidden border border-border shadow-2xl">
+          <div className="aspect-[16/9] bg-card flex items-center justify-center">
             <div className="w-full h-full p-6">
-              <div className="w-full h-full rounded-lg bg-gradient-to-br from-muted/50 to-muted border border-border/50 p-6 flex flex-col">
+              <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-6 flex flex-col">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="flex gap-1.5">
                     <div className="w-3 h-3 rounded-full bg-rose-500/60" />
@@ -73,7 +74,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
                 
                 <div className="flex gap-6 flex-1">
                   <div className="w-48 shrink-0 space-y-3">
-                    <div className="h-8 rounded bg-teal-500/20 border border-teal-500/30" />
+                    <div className="h-8 rounded bg-primary/20 border border-primary/30" />
                     <div className="h-6 rounded bg-muted/60 w-3/4" />
                     <div className="h-6 rounded bg-muted/60 w-full" />
                     <div className="h-6 rounded bg-muted/60 w-2/3" />
@@ -81,17 +82,17 @@ export default function Hero({ onCtaClick }: HeroProps) {
                   
                   <div className="flex-1 space-y-4">
                     <div className="grid grid-cols-3 gap-4">
-                      <div className="h-24 rounded-lg bg-gradient-to-br from-teal-500/10 to-cyan-500/10 border border-teal-500/20 p-3">
+                      <div className="h-24 rounded-lg bg-accent/10 border border-accent/20 p-3">
                         <div className="h-3 w-16 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-12 bg-teal-400/40 rounded" />
+                        <div className="h-8 w-12 bg-accent/40 rounded" />
                       </div>
-                      <div className="h-24 rounded-lg bg-gradient-to-br from-violet-500/10 to-purple-500/10 border border-violet-500/20 p-3">
+                      <div className="h-24 rounded-lg bg-primary/10 border border-primary/20 p-3">
                         <div className="h-3 w-20 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-16 bg-violet-400/40 rounded" />
+                        <div className="h-8 w-16 bg-primary/40 rounded" />
                       </div>
-                      <div className="h-24 rounded-lg bg-gradient-to-br from-amber-500/10 to-orange-500/10 border border-amber-500/20 p-3">
+                      <div className="h-24 rounded-lg bg-accent/10 border border-accent/20 p-3">
                         <div className="h-3 w-14 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-10 bg-amber-400/40 rounded" />
+                        <div className="h-8 w-10 bg-accent/40 rounded" />
                       </div>
                     </div>
                     
@@ -100,7 +101,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
                         {[40, 65, 45, 80, 55, 90, 70, 85, 60, 95, 75, 88].map((h, i) => (
                           <div
                             key={i}
-                            className="flex-1 rounded-t bg-gradient-to-t from-teal-500/60 to-cyan-500/40"
+                            className="flex-1 rounded-t bg-accent/60"
                             style={{ height: `${h}%` }}
                           />
                         ))}
