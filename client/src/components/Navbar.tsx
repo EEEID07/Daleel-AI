@@ -6,6 +6,8 @@ import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_176555538
 
 import Gemini_Generated_Image_sog0pzsog0pzsog0 from "@assets/Gemini_Generated_Image_sog0pzsog0pzsog0.png";
 
+import Gemini_Generated_Image_esd0axesd0axesd0 from "@assets/Gemini_Generated_Image_esd0axesd0axesd0.png";
+
 interface NavbarProps {
   onCtaClick?: () => void;
 }
@@ -34,7 +36,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
             data-testid="link-logo"
           >
             <img 
-              src={Gemini_Generated_Image_sog0pzsog0pzsog0} 
+              src={Gemini_Generated_Image_esd0axesd0axesd0} 
               alt="Daleel.AI" 
               className="h-10 w-auto brightness-0 invert"
             />
