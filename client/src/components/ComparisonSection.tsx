@@ -17,9 +17,6 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent text-accent-foreground font-bold text-lg mb-6 mx-auto">
-            3
-          </div>
           <h2
             className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
             data-testid="text-comparison-title"
