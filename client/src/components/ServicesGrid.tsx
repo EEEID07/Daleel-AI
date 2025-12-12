@@ -105,6 +105,7 @@ function DiagnoseMockup() {
       <div className="flex items-center gap-2 mb-3">
         <Target className="h-5 w-5 text-[#0F4C81]" />
         <span className="text-sm font-medium text-foreground">AI Visibility Benchmark</span>
+        <span className="text-xs text-muted-foreground italic">— Airline Client Example (Data Anonymized)</span>
       </div>
       
       {/* Header row */}
