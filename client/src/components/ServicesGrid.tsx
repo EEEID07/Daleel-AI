@@ -261,9 +261,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
           <h2
             className="text-3xl sm:text-4xl font-bold text-foreground"
             data-testid="text-services-title"
-          >
-            End-to-end GEO for Arabic brands
-          </h2>
+          >End-to-end GEO for brands in MENA</h2>
         </motion.div>
 
         <div className="space-y-24 lg:space-y-32">
