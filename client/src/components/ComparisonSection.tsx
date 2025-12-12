@@ -3,7 +3,7 @@ import { TrendingUp } from "lucide-react";
 
 export default function ComparisonSection() {
   return (
-    <section id="why-now" className="py-24 px-4 sm:px-6 lg:px-8 bg-muted/30">
+    <section id="why-now" className="py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
