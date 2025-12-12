@@ -47,14 +47,6 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
             <p className="text-lg text-muted-foreground mb-8">
               If AI doesn't know your brand accurately, you're invisible to the next generation of customers.
             </p>
-            
-            <Button
-              variant="default"
-              onClick={onCtaClick}
-              data-testid="button-cta-comparison"
-            >
-              Schedule a Consultation
-            </Button>
           </motion.div>
           
           <motion.div
