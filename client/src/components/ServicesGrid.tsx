@@ -111,7 +111,7 @@ function DiagnoseMockup() {
       {/* Header row */}
       <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-semibold text-muted-foreground border-b border-border/50 mb-2">
         <div className="col-span-3">Company</div>
-        <div className="col-span-1 text-center">Score</div>
+        <div className="col-span-1 text-center">AI Visibility Score</div>
         <div className="col-span-2">Sentiment</div>
         <div className="col-span-6">Risk Factor</div>
       </div>
