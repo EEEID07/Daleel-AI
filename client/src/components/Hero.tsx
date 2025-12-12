@@ -1,7 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import KnowledgeGraph from "./KnowledgeGraph";
-import { ArrowRight, Sparkles } from "lucide-react";
 
 interface HeroProps {
   onCtaClick?: () => void;
@@ -9,51 +7,39 @@ interface HeroProps {
 
 export default function Hero({ onCtaClick }: HeroProps) {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-violet-600/20 via-background to-teal-500/20" />
-        <KnowledgeGraph />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/30 to-background" />
-      </div>
-
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section className="relative min-h-screen flex flex-col items-center justify-center pt-24 pb-16 px-4">
+      <div className="max-w-4xl mx-auto text-center">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-teal-500/20 to-violet-500/20 border border-teal-400/30 mb-8">
-            <Sparkles className="h-4 w-4 text-teal-400" />
-            <span className="text-sm font-medium text-teal-300">MENA's First GEO Agency</span>
-          </div>
-          
           <h1
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground mb-6"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground mb-6 leading-tight"
             data-testid="text-hero-headline"
           >
-            Make AI{" "}
-            <span className="bg-gradient-to-r from-teal-400 via-cyan-400 to-violet-400 bg-clip-text text-transparent">Love</span>{" "}
-            Your Brand
+            Make AI your brand's{" "}
+            <span className="bg-gradient-to-r from-teal-400 via-cyan-400 to-teal-400 bg-clip-text text-transparent">
+              most powerful advocate
+            </span>
           </h1>
         </motion.div>
 
         <motion.p
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-10"
+          transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
+          className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10"
           data-testid="text-hero-subheadline"
         >
-          We help Arabic brands become the{" "}
-          <span className="text-foreground font-medium">trusted source</span> for ChatGPT, Gemini, and Claude. 
-          Stop being hallucinated. Start being recommended.
+          A GEO agency that helps Arabic brands track and actually increase
+          visibility in AI search tools like ChatGPT, Gemini, and Mistral.
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+          transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
         >
           <Button
             size="lg"
@@ -61,32 +47,72 @@ export default function Hero({ onCtaClick }: HeroProps) {
             onClick={onCtaClick}
             data-testid="button-cta-hero"
           >
-            Get Your Free AI Audit
-            <ArrowRight className="ml-2 h-5 w-5" />
+            Get a demo
           </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            className="border-violet-400/50 text-violet-300 hover:bg-violet-400/10 px-8 py-6 text-lg"
-            onClick={onCtaClick}
-            data-testid="button-secondary-hero"
-          >
-            See How It Works
-          </Button>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1, delay: 0.8 }}
-          className="mt-16 flex items-center justify-center gap-2 text-sm text-muted-foreground"
-        >
-          <span className="inline-flex items-center gap-1.5">
-            <span className="inline-block w-2 h-2 rounded-full bg-teal-400 animate-pulse" />
-            Trusted by 50+ leading brands across the Gulf
-          </span>
         </motion.div>
       </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
+        className="mt-16 w-full max-w-5xl mx-auto px-4"
+      >
+        <div className="relative rounded-xl overflow-hidden border border-border shadow-2xl shadow-teal-500/10">
+          <div className="aspect-[16/9] bg-gradient-to-br from-card via-card to-muted flex items-center justify-center">
+            <div className="w-full h-full p-6">
+              <div className="w-full h-full rounded-lg bg-gradient-to-br from-muted/50 to-muted border border-border/50 p-6 flex flex-col">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="flex gap-1.5">
+                    <div className="w-3 h-3 rounded-full bg-rose-500/60" />
+                    <div className="w-3 h-3 rounded-full bg-amber-500/60" />
+                    <div className="w-3 h-3 rounded-full bg-emerald-500/60" />
+                  </div>
+                  <div className="flex-1 h-6 rounded bg-muted/80" />
+                </div>
+                
+                <div className="flex gap-6 flex-1">
+                  <div className="w-48 shrink-0 space-y-3">
+                    <div className="h-8 rounded bg-teal-500/20 border border-teal-500/30" />
+                    <div className="h-6 rounded bg-muted/60 w-3/4" />
+                    <div className="h-6 rounded bg-muted/60 w-full" />
+                    <div className="h-6 rounded bg-muted/60 w-2/3" />
+                  </div>
+                  
+                  <div className="flex-1 space-y-4">
+                    <div className="grid grid-cols-3 gap-4">
+                      <div className="h-24 rounded-lg bg-gradient-to-br from-teal-500/10 to-cyan-500/10 border border-teal-500/20 p-3">
+                        <div className="h-3 w-16 bg-muted/60 rounded mb-2" />
+                        <div className="h-8 w-12 bg-teal-400/40 rounded" />
+                      </div>
+                      <div className="h-24 rounded-lg bg-gradient-to-br from-violet-500/10 to-purple-500/10 border border-violet-500/20 p-3">
+                        <div className="h-3 w-20 bg-muted/60 rounded mb-2" />
+                        <div className="h-8 w-16 bg-violet-400/40 rounded" />
+                      </div>
+                      <div className="h-24 rounded-lg bg-gradient-to-br from-amber-500/10 to-orange-500/10 border border-amber-500/20 p-3">
+                        <div className="h-3 w-14 bg-muted/60 rounded mb-2" />
+                        <div className="h-8 w-10 bg-amber-400/40 rounded" />
+                      </div>
+                    </div>
+                    
+                    <div className="h-32 rounded-lg bg-muted/30 border border-border/50 p-4">
+                      <div className="flex items-end gap-2 h-full">
+                        {[40, 65, 45, 80, 55, 90, 70, 85, 60, 95, 75, 88].map((h, i) => (
+                          <div
+                            key={i}
+                            className="flex-1 rounded-t bg-gradient-to-t from-teal-500/60 to-cyan-500/40"
+                            style={{ height: `${h}%` }}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </motion.div>
     </section>
   );
 }

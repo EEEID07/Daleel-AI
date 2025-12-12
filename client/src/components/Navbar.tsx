@@ -11,9 +11,8 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { label: "Services", href: "#services" },
-    { label: "Our Tech", href: "#comparison" },
-    { label: "The Audit", href: "#audit" },
+    { label: "How it works", href: "#services" },
+    { label: "Why now", href: "#comparison" },
   ];
 
   const handleNavClick = (href: string) => {
@@ -23,15 +22,15 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-4 h-16">
           <a
             href="#"
-            className="text-xl font-bold tracking-widest text-foreground"
+            className="text-xl font-bold tracking-wide text-foreground"
             data-testid="link-logo"
           >
-            DALEEL
+            daleel
           </a>
 
           <div className="hidden md:flex items-center gap-8">
@@ -49,11 +48,11 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
 
           <div className="hidden md:block">
             <Button
-              className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white shadow-lg shadow-teal-500/20"
+              className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-600 hover:to-cyan-600 text-white"
               onClick={onCtaClick}
               data-testid="button-cta-nav"
             >
-              Get Free AI Audit
+              Get a demo
             </Button>
           </div>
 
@@ -93,7 +92,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
                 onClick={onCtaClick}
                 data-testid="button-cta-mobile"
               >
-                Get Free AI Audit
+                Get a demo
               </Button>
             </div>
           </motion.div>

@@ -11,7 +11,7 @@ export default function Home() {
   const handleCtaClick = () => {
     toast({
       title: "Coming Soon",
-      description: "The Hallucination Score tool is launching soon. Stay tuned!",
+      description: "The Daleel demo is launching soon. Stay tuned!",
     });
   };
 
@@ -20,8 +20,8 @@ export default function Home() {
       <Navbar onCtaClick={handleCtaClick} />
       <main>
         <Hero onCtaClick={handleCtaClick} />
-        <ComparisonSection />
-        <ServicesGrid />
+        <ServicesGrid onCtaClick={handleCtaClick} />
+        <ComparisonSection onCtaClick={handleCtaClick} />
       </main>
       <Footer />
     </div>
