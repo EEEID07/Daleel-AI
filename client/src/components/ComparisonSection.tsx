@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { TrendingDown } from "lucide-react";
+import { TrendingUp } from "lucide-react";
 
 export default function ComparisonSection() {
   return (
@@ -55,7 +55,7 @@ export default function ComparisonSection() {
               <div className="w-full flex flex-col">
                 <div className="flex items-center mb-6">
                   <div className="flex items-center gap-2">
-                    <TrendingDown className="h-5 w-5 text-[#0F4C81]" />
+                    <TrendingUp className="h-5 w-5 text-[#0F4C81]" />
                     <span className="text-sm font-medium text-foreground">Search Market Share Projection</span>
                   </div>
                 </div>
