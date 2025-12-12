@@ -4,8 +4,6 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
 
-import Gemini_Generated_Image_5j8i5r5j8i5r5j8i from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i.png";
-
 interface NavbarProps {
   onCtaClick?: () => void;
 }
@@ -14,8 +12,9 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { label: "How it works", href: "#services" },
-    { label: "Why now", href: "#comparison" },
+    { label: "How we help", href: "#how-we-help" },
+    { label: "GEO vs. SEO", href: "#geo-vs-seo" },
+    { label: "Why now", href: "#why-now" },
   ];
 
   const handleNavClick = (href: string) => {
@@ -34,7 +33,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
             data-testid="link-logo"
           >
             <img 
-              src={Gemini_Generated_Image_5j8i5r5j8i5r5j8i} 
+              src={logoImage} 
               alt="Daleel.AI" 
               className="h-12 w-auto rounded"
             />
@@ -74,6 +73,7 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
           </Button>
         </div>
       </div>
+
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div

@@ -246,7 +246,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
   ];
 
   return (
-    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8 bg-background">
+    <section id="how-we-help" className="py-24 px-4 sm:px-6 lg:px-8 bg-background">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -255,13 +255,16 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
           transition={{ duration: 0.6 }}
           className="text-center mb-20"
         >
-          <span className="text-sm text-muted-foreground uppercase tracking-wider mb-4 block">
-            How we help
-          </span>
+          <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent text-accent-foreground font-bold text-lg mb-6 mx-auto">
+            1
+          </div>
           <h2
-            className="text-3xl sm:text-4xl font-bold text-foreground"
+            className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
             data-testid="text-services-title"
-          >End-to-end GEO for MENA brands</h2>
+          >How we help</h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            End-to-end GEO for MENA brands
+          </p>
         </motion.div>
 
         <div className="space-y-24 lg:space-y-32">

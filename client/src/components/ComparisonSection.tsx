@@ -8,8 +8,29 @@ interface ComparisonSectionProps {
 
 export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps) {
   return (
-    <section id="comparison" className="py-24 px-4 sm:px-6 lg:px-8 bg-muted/30">
+    <section id="why-now" className="py-24 px-4 sm:px-6 lg:px-8 bg-muted/30">
       <div className="max-w-6xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent text-accent-foreground font-bold text-lg mb-6 mx-auto">
+            3
+          </div>
+          <h2
+            className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
+            data-testid="text-comparison-title"
+          >
+            Why now
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            AI is changing how customers find you
+          </p>
+        </motion.div>
+
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -18,12 +39,11 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
             transition={{ duration: 0.6 }}
             className="flex-1"
           >
-            <h2
-              className="text-3xl sm:text-4xl font-bold text-foreground mb-6"
-              data-testid="text-comparison-title"
+            <h3
+              className="text-2xl sm:text-3xl font-bold text-foreground mb-6"
             >
-              AI is changing how customers find you
-            </h2>
+              The shift is happening now
+            </h3>
             
             <p className="text-lg text-muted-foreground mb-6">
               Traditional search is getting replaced. AI tools like ChatGPT, Gemini, and Mistral are rapidly changing how people in the Gulf discover brands and make decisions.

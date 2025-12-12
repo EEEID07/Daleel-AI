@@ -1,7 +1,5 @@
 import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
 
-import Gemini_Generated_Image_5j8i5r5j8i5r5j8i from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i.png";
-
 export default function Footer() {
   return (
     <footer className="py-12 px-4 sm:px-6 lg:px-8 bg-accent text-accent-foreground">
@@ -9,7 +7,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <img 
-              src={Gemini_Generated_Image_5j8i5r5j8i5r5j8i} 
+              src={logoImage} 
               alt="Daleel.AI" 
               className="h-10 w-auto rounded"
               data-testid="img-footer-logo"
@@ -21,16 +19,23 @@ export default function Footer() {
 
           <div className="flex items-center gap-6 text-sm text-accent-foreground/80">
             <a
-              href="#services"
+              href="#how-we-help"
               className="hover:text-accent-foreground transition-colors"
-              data-testid="link-footer-services"
+              data-testid="link-footer-how-we-help"
             >
-              How it works
+              How we help
             </a>
             <a
-              href="#comparison"
+              href="#geo-vs-seo"
               className="hover:text-accent-foreground transition-colors"
-              data-testid="link-footer-tech"
+              data-testid="link-footer-geo-vs-seo"
+            >
+              GEO vs. SEO
+            </a>
+            <a
+              href="#why-now"
+              className="hover:text-accent-foreground transition-colors"
+              data-testid="link-footer-why-now"
             >
               Why now
             </a>

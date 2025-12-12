@@ -1,7 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import ComparisonSection from "@/components/ComparisonSection";
 import ServicesGrid from "@/components/ServicesGrid";
+import GeoVsSeoSection from "@/components/GeoVsSeoSection";
+import ComparisonSection from "@/components/ComparisonSection";
 import Footer from "@/components/Footer";
 import { useToast } from "@/hooks/use-toast";
 
@@ -21,6 +22,7 @@ export default function Home() {
       <main>
         <Hero onCtaClick={handleCtaClick} />
         <ServicesGrid onCtaClick={handleCtaClick} />
+        <GeoVsSeoSection />
         <ComparisonSection onCtaClick={handleCtaClick} />
       </main>
       <Footer />
