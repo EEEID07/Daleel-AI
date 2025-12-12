@@ -23,7 +23,7 @@ export default function Home() {
         <Hero onCtaClick={handleCtaClick} />
         <ServicesGrid onCtaClick={handleCtaClick} />
         <GeoVsSeoSection />
-        <ComparisonSection onCtaClick={handleCtaClick} />
+        <ComparisonSection />
       </main>
       <Footer />
     </div>

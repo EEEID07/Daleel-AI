@@ -1,12 +1,7 @@
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
 import { TrendingDown } from "lucide-react";
 
-interface ComparisonSectionProps {
-  onCtaClick?: () => void;
-}
-
-export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps) {
+export default function ComparisonSection() {
   return (
     <section id="why-now" className="py-24 px-4 sm:px-6 lg:px-8 bg-muted/30">
       <div className="max-w-6xl mx-auto">
@@ -56,44 +51,74 @@ export default function ComparisonSection({ onCtaClick }: ComparisonSectionProps
             transition={{ duration: 0.6, delay: 0.2 }}
             className="flex-1 w-full"
           >
-            <div className="aspect-[4/3] rounded-xl overflow-hidden border border-border shadow-lg bg-card p-6">
-              <div className="w-full h-full flex flex-col">
+            <div className="rounded-xl overflow-hidden border border-border shadow-lg bg-card p-6">
+              <div className="w-full flex flex-col">
                 <div className="flex items-center gap-2 mb-4">
                   <TrendingDown className="h-5 w-5 text-rose-500 dark:text-rose-400" />
-                  <span className="text-sm text-muted-foreground">Search behavior shift</span>
+                  <span className="text-sm text-muted-foreground">Search market share projection</span>
                 </div>
                 
                 <div className="flex-1 flex flex-col justify-center">
-                  <div className="relative h-40">
-                    <svg className="w-full h-full" viewBox="0 0 400 160" fill="none">
+                  <div className="relative h-48">
+                    <svg className="w-full h-full" viewBox="0 0 400 200" fill="none">
+                      {/* Y-axis labels */}
+                      <text x="8" y="25" fill="hsl(var(--muted-foreground))" fontSize="10">100%</text>
+                      <text x="12" y="75" fill="hsl(var(--muted-foreground))" fontSize="10">50%</text>
+                      <text x="16" y="125" fill="hsl(var(--muted-foreground))" fontSize="10">0%</text>
+                      
+                      {/* X-axis labels */}
+                      <text x="50" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2024</text>
+                      <text x="140" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2026</text>
+                      <text x="230" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2028</text>
+                      <text x="320" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2030</text>
+                      
+                      {/* Traditional Search line (90% -> 71% -> 48% -> 30%) */}
                       <path
-                        d="M 20 140 Q 100 130 150 100 Q 200 70 250 60 Q 300 50 380 20"
+                        d="M 60 29 L 150 54 L 240 77 L 330 95"
                         stroke="hsl(var(--muted-foreground))"
-                        strokeWidth="2"
+                        strokeWidth="2.5"
                         strokeDasharray="6 4"
                         fill="none"
-                        opacity="0.5"
+                        opacity="0.7"
                       />
-                      <text x="20" y="155" fill="hsl(var(--muted-foreground))" fontSize="10">Traditional Search</text>
+                      <circle cx="60" cy="29" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
+                      <circle cx="150" cy="54" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
+                      <circle cx="240" cy="77" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
+                      <circle cx="330" cy="95" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
                       
+                      {/* AI Search line (10% -> 29% -> 52% -> 70%) */}
                       <path
-                        d="M 20 140 Q 100 135 150 120 Q 200 100 250 70 Q 300 40 380 15"
+                        d="M 60 111 L 150 96 L 240 73 L 330 55"
                         stroke="hsl(var(--accent))"
                         strokeWidth="3"
                         fill="none"
                       />
-                      <text x="300" y="30" fill="hsl(var(--accent))" fontSize="10" fontWeight="600">AI Search</text>
+                      <circle cx="60" cy="111" r="4" fill="hsl(var(--accent))" />
+                      <circle cx="150" cy="96" r="4" fill="hsl(var(--accent))" />
+                      <circle cx="240" cy="73" r="4" fill="hsl(var(--accent))" />
+                      <circle cx="330" cy="55" r="4" fill="hsl(var(--accent))" />
+                      
+                      {/* Intersection point callout (around 2027, ~50%) */}
+                      <circle cx="195" cy="75" r="6" fill="hsl(var(--accent))" stroke="hsl(var(--background))" strokeWidth="2" />
+                      
+                      {/* Callout box */}
+                      <rect x="115" y="160" width="170" height="28" rx="4" fill="hsl(var(--accent))" />
+                      <text x="200" y="178" fill="hsl(var(--accent-foreground))" fontSize="10" fontWeight="600" textAnchor="middle">AI Search overtakes Traditional Search</text>
+                      
+                      {/* Callout line */}
+                      <path d="M 195 81 L 195 160" stroke="hsl(var(--accent))" strokeWidth="1.5" strokeDasharray="3 2" />
                     </svg>
                   </div>
                   
-                  <div className="mt-6 grid grid-cols-2 gap-4">
-                    <div className="p-3 rounded-lg bg-muted/50 border border-border/50 text-center">
-                      <div className="text-2xl font-bold text-foreground">40%</div>
-                      <div className="text-xs text-muted-foreground">of Gen Z use ChatGPT for search</div>
+                  {/* Legend */}
+                  <div className="mt-4 flex items-center justify-center gap-6">
+                    <div className="flex items-center gap-2">
+                      <div className="w-4 h-0.5 bg-muted-foreground opacity-70" style={{ borderStyle: 'dashed' }}></div>
+                      <span className="text-xs text-muted-foreground">Traditional Search</span>
                     </div>
-                    <div className="p-3 rounded-lg bg-muted/50 border border-border/50 text-center">
-                      <div className="text-2xl font-bold text-accent">2025</div>
-                      <div className="text-xs text-muted-foreground">AI search becomes mainstream</div>
+                    <div className="flex items-center gap-2">
+                      <div className="w-4 h-0.5 bg-accent"></div>
+                      <span className="text-xs text-accent font-medium">AI Search</span>
                     </div>
                   </div>
                 </div>
