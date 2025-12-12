@@ -38,14 +38,34 @@ function DiagnoseMockup() {
       risk: "Product Tunnel Vision"
     },
     {
-      company: "Legacy National Carrier",
-      score: 45,
-      scoreColor: "text-rose-500",
-      bgColor: "bg-rose-500/10",
-      borderColor: "border-rose-500/30",
-      dotColor: "bg-rose-500",
-      sentiment: "Improving, Strict",
-      risk: "Legacy Branding"
+      company: "Luxury Hospitality Group",
+      score: 82,
+      scoreColor: "text-emerald-500",
+      bgColor: "bg-emerald-500/10",
+      borderColor: "border-emerald-500/30",
+      dotColor: "bg-emerald-500",
+      sentiment: "Iconic, Opulent",
+      risk: "Amenity Hallucinations"
+    },
+    {
+      company: "Regional Low-Cost Carrier",
+      score: 76,
+      scoreColor: "text-emerald-500",
+      bgColor: "bg-emerald-500/10",
+      borderColor: "border-emerald-500/30",
+      dotColor: "bg-emerald-500",
+      sentiment: "Cheap, Efficient",
+      risk: "The Budget Trap"
+    },
+    {
+      company: "Emerging Cultural Destination",
+      score: 68,
+      scoreColor: "text-amber-500",
+      bgColor: "bg-amber-500/10",
+      borderColor: "border-amber-500/30",
+      dotColor: "bg-amber-500",
+      sentiment: "Historic, Magical",
+      risk: "Logistics Void"
     },
     {
       company: "New Mega-Destination",
@@ -56,43 +76,63 @@ function DiagnoseMockup() {
       dotColor: "bg-amber-500",
       sentiment: "Visionary, Future",
       risk: "Ghost Inventory"
+    },
+    {
+      company: "Pre-Launch Airline Startup",
+      score: 50,
+      scoreColor: "text-rose-500",
+      bgColor: "bg-rose-500/10",
+      borderColor: "border-rose-500/30",
+      dotColor: "bg-rose-500",
+      sentiment: "Disruptor, Digital",
+      risk: "Rumor Mill"
+    },
+    {
+      company: "Legacy National Carrier",
+      score: 45,
+      scoreColor: "text-rose-500",
+      bgColor: "bg-rose-500/10",
+      borderColor: "border-rose-500/30",
+      dotColor: "bg-rose-500",
+      sentiment: "Improving, Strict",
+      risk: "Legacy Branding"
     }
   ];
 
   return (
-    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-4 flex flex-col">
-      <div className="flex items-center gap-2 mb-3">
+    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-3 flex flex-col">
+      <div className="flex items-center gap-2 mb-2">
         <Target className="h-4 w-4 text-[#0F4C81]" />
         <span className="text-xs font-medium text-foreground">AI Visibility Benchmark</span>
       </div>
       
       {/* Header row */}
-      <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-medium text-muted-foreground border-b border-border/50 mb-2">
-        <div className="col-span-4">Company Profile</div>
+      <div className="grid grid-cols-12 gap-1 px-2 py-1 text-[9px] font-medium text-muted-foreground border-b border-border/50 mb-1">
+        <div className="col-span-4">Company</div>
         <div className="col-span-2 text-center">Score</div>
         <div className="col-span-3">Sentiment</div>
-        <div className="col-span-3">Risk Factor</div>
+        <div className="col-span-3">Risk</div>
       </div>
       
-      <div className="space-y-1.5 flex-1 overflow-hidden">
+      <div className="space-y-1 flex-1 overflow-hidden">
         {diagnoseData.map((item, index) => (
           <div 
             key={index}
-            className={`grid grid-cols-12 gap-2 p-2 rounded-md ${item.bgColor} border ${item.borderColor} items-center`}
+            className={`grid grid-cols-12 gap-1 px-2 py-1.5 rounded-md ${item.bgColor} border ${item.borderColor} items-center`}
           >
-            <div className="col-span-4 flex items-center gap-1.5">
-              <div className={`h-2 w-2 rounded-full ${item.dotColor} flex-shrink-0`} />
-              <span className="text-[10px] font-medium text-foreground truncate">{item.company}</span>
+            <div className="col-span-4 flex items-center gap-1">
+              <div className={`h-1.5 w-1.5 rounded-full ${item.dotColor} flex-shrink-0`} />
+              <span className="text-[8px] font-medium text-foreground truncate">{item.company}</span>
             </div>
             <div className="col-span-2 text-center">
-              <span className={`text-sm font-bold ${item.scoreColor}`}>{item.score}</span>
-              <span className="text-[9px] text-muted-foreground">/100</span>
+              <span className={`text-[10px] font-bold ${item.scoreColor}`}>{item.score}</span>
+              <span className="text-[7px] text-muted-foreground">/100</span>
             </div>
             <div className="col-span-3">
-              <span className="text-[9px] text-muted-foreground italic">"{item.sentiment}"</span>
+              <span className="text-[7px] text-muted-foreground italic">"{item.sentiment}"</span>
             </div>
             <div className="col-span-3">
-              <span className="text-[9px] text-foreground/80">{item.risk}</span>
+              <span className="text-[7px] text-foreground/80">{item.risk}</span>
             </div>
           </div>
         ))}
