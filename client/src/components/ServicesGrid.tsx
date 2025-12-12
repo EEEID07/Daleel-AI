@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Target, Rocket, BarChart3, Sparkles, Search } from "lucide-react";
+import { Target, Rocket, BarChart3, Sparkles, Search, ChevronDown, ChevronUp } from "lucide-react";
+import { useState } from "react";
 
 const CALENDLY_URL = "https://calendly.com/eddyeeid/30min";
 
@@ -17,6 +18,7 @@ interface FeatureBlockProps {
 }
 
 function DiagnoseMockup() {
+  const [expanded, setExpanded] = useState(false);
   const diagnoseData = [
     {
       company: "Global Airline Leader",
@@ -118,7 +120,7 @@ function DiagnoseMockup() {
       </div>
       
       <div className="space-y-1.5">
-        {diagnoseData.map((item, index) => (
+        {(expanded ? diagnoseData : diagnoseData.slice(0, 3)).map((item, index) => (
           <div 
             key={index}
             className={`relative grid grid-cols-12 gap-2 px-2 py-2 rounded-md ${item.bgColor} border-2 ${item.borderColor} items-start ${item.isYourBrand ? 'ring-2 ring-[#0F4C81] ring-offset-1' : ''}`}
@@ -145,8 +147,10 @@ function DiagnoseMockup() {
         ))}
       </div>
 
-      {/* Breakdown by AI search tool */}
-      <div className="mt-4 pt-4 border-t border-border/50">
+      {expanded && (
+        <>
+          {/* Breakdown by AI search tool */}
+          <div className="mt-4 pt-4 border-t border-border/50">
         <div className="flex items-center gap-2 mb-3">
           <Search className="h-5 w-5 text-[#0F4C81]" />
           <span className="text-sm font-medium text-foreground">Deepdive #1 on Regional Challenger Airline: Breakdown by AI Search Tool</span>
@@ -256,11 +260,32 @@ function DiagnoseMockup() {
           </div>
         </div>
       </div>
+      </>
+      )}
+
+      <button
+        onClick={() => setExpanded(!expanded)}
+        className="mt-3 w-full flex items-center justify-center gap-1 text-[10px] font-medium text-muted-foreground hover:text-foreground transition-colors py-2 border-t border-border/50"
+        data-testid="button-diagnose-expand"
+      >
+        {expanded ? (
+          <>
+            <ChevronUp className="h-3 w-3" />
+            Show less
+          </>
+        ) : (
+          <>
+            <ChevronDown className="h-3 w-3" />
+            Show more ({diagnoseData.length - 3} more companies + deepdive)
+          </>
+        )}
+      </button>
     </div>
   );
 }
 
 function OptimizeMockup() {
+  const [expanded, setExpanded] = useState(false);
   const optimizeData = [
     {
       phase: "Phase 1: Technical & Schema",
@@ -333,7 +358,7 @@ function OptimizeMockup() {
       </div>
       
       <div className="space-y-3">
-        {optimizeData.map((phase, phaseIndex) => (
+        {(expanded ? optimizeData : optimizeData.slice(0, 1)).map((phase, phaseIndex) => (
           <div key={phaseIndex} className={`rounded-md ${phase.phaseBg} border border-border/30 p-2`}>
             <div className={`text-[10px] font-bold ${phase.phaseColor} mb-2`}>{phase.phase}</div>
             
@@ -362,6 +387,24 @@ function OptimizeMockup() {
           </div>
         ))}
       </div>
+
+      <button
+        onClick={() => setExpanded(!expanded)}
+        className="mt-3 w-full flex items-center justify-center gap-1 text-[10px] font-medium text-muted-foreground hover:text-foreground transition-colors py-2 border-t border-border/50"
+        data-testid="button-optimize-expand"
+      >
+        {expanded ? (
+          <>
+            <ChevronUp className="h-3 w-3" />
+            Show less
+          </>
+        ) : (
+          <>
+            <ChevronDown className="h-3 w-3" />
+            Show more ({optimizeData.length - 1} more phases)
+          </>
+        )}
+      </button>
     </div>
   );
 }
