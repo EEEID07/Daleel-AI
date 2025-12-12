@@ -141,7 +141,7 @@ function DiagnoseMockup() {
       <div className="mt-4 pt-4 border-t border-border/50">
         <div className="flex items-center gap-2 mb-3">
           <Search className="h-5 w-5 text-[#0F4C81]" />
-          <span className="text-sm font-medium text-foreground">Breakdown by AI Search Tool</span>
+          <span className="text-sm font-medium text-foreground">Deepdive on Regional Challenger Airline: Breakdown by AI Search Tool</span>
         </div>
         
         {/* Header row */}
