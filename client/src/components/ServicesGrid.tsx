@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Target, Rocket, BarChart3, Sparkles } from "lucide-react";
+import { Target, Rocket, BarChart3, Sparkles, Search } from "lucide-react";
 
 interface FeatureBlockProps {
   title: string;
@@ -135,6 +135,75 @@ function DiagnoseMockup() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* Breakdown by AI search tool */}
+      <div className="mt-4 pt-4 border-t border-border/50">
+        <div className="flex items-center gap-2 mb-3">
+          <Search className="h-5 w-5 text-[#0F4C81]" />
+          <span className="text-sm font-medium text-foreground">Breakdown by AI Search Tool</span>
+        </div>
+        
+        {/* Header row */}
+        <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-semibold text-muted-foreground border-b border-border/50 mb-2">
+          <div className="col-span-2">AI Platform</div>
+          <div className="col-span-1 text-center">Score</div>
+          <div className="col-span-5">AI Perception & Analysis</div>
+          <div className="col-span-4">Daleel.AI Verdict</div>
+        </div>
+        
+        <div className="space-y-1.5">
+          {/* ChatGPT */}
+          <div className="grid grid-cols-12 gap-2 px-2 py-2 rounded-md bg-emerald-500/10 border border-emerald-500/30 items-start">
+            <div className="col-span-2 flex items-center gap-1.5">
+              <div className="h-2 w-2 rounded-full bg-emerald-500 flex-shrink-0" />
+              <span className="text-[9px] font-semibold text-foreground leading-snug">ChatGPT (OpenAI)</span>
+            </div>
+            <div className="col-span-1 text-center">
+              <span className="text-xs font-bold text-emerald-500">95</span>
+            </div>
+            <div className="col-span-5">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>The Brand Champion.</strong> Aggressively recommends this airline for "Luxury" and "Business" queries. It has consumed millions of positive "Best Airline" awards and reviews.</span>
+            </div>
+            <div className="col-span-4">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>Excellent.</strong> Historical PR efforts have successfully trained this model to favor the brand.</span>
+            </div>
+          </div>
+          
+          {/* Perplexity */}
+          <div className="grid grid-cols-12 gap-2 px-2 py-2 rounded-md bg-amber-500/10 border border-amber-500/30 items-start">
+            <div className="col-span-2 flex items-center gap-1.5">
+              <div className="h-2 w-2 rounded-full bg-amber-500 flex-shrink-0" />
+              <span className="text-[9px] font-semibold text-foreground leading-snug">Perplexity (Search)</span>
+            </div>
+            <div className="col-span-1 text-center">
+              <span className="text-xs font-bold text-amber-500">85</span>
+            </div>
+            <div className="col-span-5">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>The Skeptic.</strong> Focuses on recent citations and pricing. It respects quality but heavily weighs "Value for Money" against competitors.</span>
+            </div>
+            <div className="col-span-4">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>Good.</strong> Needs more recent "Deal/Offer" press releases to balance the "High Price" narrative.</span>
+            </div>
+          </div>
+          
+          {/* Google Gemini */}
+          <div className="grid grid-cols-12 gap-2 px-2 py-2 rounded-md bg-amber-500/10 border border-amber-500/30 items-start">
+            <div className="col-span-2 flex items-center gap-1.5">
+              <div className="h-2 w-2 rounded-full bg-amber-500 flex-shrink-0" />
+              <span className="text-[9px] font-semibold text-foreground leading-snug">Google Gemini</span>
+            </div>
+            <div className="col-span-1 text-center">
+              <span className="text-xs font-bold text-amber-500">82</span>
+            </div>
+            <div className="col-span-5">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>The Utilitarian.</strong> Treats the airline as a commodity. Excels at schedules but fails to describe the soft product (dining, service) that justifies the price.</span>
+            </div>
+            <div className="col-span-4">
+              <span className="text-[8px] text-foreground/90 leading-none"><strong>Risk.</strong> Losing "AI Overviews" on Google because the website lacks structured schema data.</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
