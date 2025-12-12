@@ -31,11 +31,12 @@ function DiagnoseMockup() {
       company: "Regional Challenger Airline",
       score: 88,
       scoreColor: "text-emerald-500",
-      bgColor: "bg-emerald-500/10",
-      borderColor: "border-emerald-500/30",
+      bgColor: "bg-[#0F4C81]/15",
+      borderColor: "border-[#0F4C81]",
       dotColor: "bg-emerald-500",
       sentiment: "Best Business Class",
-      risk: "Product Tunnel Vision. The AI is obsessed with their signature business seat; other amenities (economy comfort, lounges) get zero visibility."
+      risk: "Product Tunnel Vision. The AI is obsessed with their signature business seat; other amenities (economy comfort, lounges) get zero visibility.",
+      isYourBrand: true
     },
     {
       company: "Luxury Hospitality Group",
@@ -118,8 +119,13 @@ function DiagnoseMockup() {
         {diagnoseData.map((item, index) => (
           <div 
             key={index}
-            className={`grid grid-cols-12 gap-2 px-2 py-2 rounded-md ${item.bgColor} border ${item.borderColor} items-start`}
+            className={`relative grid grid-cols-12 gap-2 px-2 py-2 rounded-md ${item.bgColor} border-2 ${item.borderColor} items-start ${item.isYourBrand ? 'ring-2 ring-[#0F4C81] ring-offset-1' : ''}`}
           >
+            {item.isYourBrand && (
+              <div className="absolute -top-2 left-3 px-2 py-0.5 bg-[#0F4C81] text-white text-[7px] font-bold rounded-sm uppercase tracking-wide">
+                Your Brand
+              </div>
+            )}
             <div className="col-span-3 flex items-center gap-1.5">
               <div className={`h-2 w-2 rounded-full ${item.dotColor} flex-shrink-0`} />
               <span className="text-[9px] font-semibold text-foreground leading-snug">{item.company}</span>
