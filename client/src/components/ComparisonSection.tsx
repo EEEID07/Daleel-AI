@@ -53,21 +53,10 @@ export default function ComparisonSection() {
           >
             <div className="rounded-xl border border-border shadow-lg bg-card p-8">
               <div className="w-full flex flex-col">
-                <div className="flex items-center justify-between mb-6">
+                <div className="flex items-center mb-6">
                   <div className="flex items-center gap-2">
                     <TrendingDown className="h-5 w-5 text-[#0F4C81]" />
                     <span className="text-sm font-medium text-foreground">Search Market Share Projection</span>
-                  </div>
-                  {/* Legend */}
-                  <div className="flex items-center gap-4">
-                    <div className="flex items-center gap-2">
-                      <div className="w-3 h-3 rounded-full bg-gray-400"></div>
-                      <span className="text-xs text-muted-foreground">Traditional</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <div className="w-3 h-3 rounded-full bg-[#0F4C81]"></div>
-                      <span className="text-xs text-[#0F4C81] font-medium">AI Search</span>
-                    </div>
                   </div>
                 </div>
                 
@@ -93,6 +82,10 @@ export default function ComparisonSection() {
                         opacity="0.1"
                       />
                       
+                      {/* Traditional Search label on the left */}
+                      <text x="5" y="36" fill="#6B7280" fontSize="9" fontWeight="500">Traditional Search</text>
+                      <text x="5" y="47" fill="#6B7280" fontSize="8">(e.g., Google)</text>
+                      
                       {/* Traditional Search line (90% -> 71% -> 48% -> 30%) - Grey */}
                       <path
                         d="M 70 52 L 165 75 L 260 98 L 355 122"
@@ -112,6 +105,10 @@ export default function ComparisonSection() {
                       <circle cx="355" cy="122" r="6" fill="#9CA3AF" />
                       <text x="355" y="138" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">30%</text>
                       
+                      {/* AI Search label on the left */}
+                      <text x="5" y="138" fill="#0F4C81" fontSize="9" fontWeight="500">AI Search</text>
+                      <text x="5" y="149" fill="#0F4C81" fontSize="8">(e.g., ChatGPT)</text>
+                      
                       {/* AI Search line (10% -> 29% -> 52% -> 70%) - Blue */}
                       <path
                         d="M 70 148 L 165 125 L 260 86 L 355 60"
@@ -130,17 +127,13 @@ export default function ComparisonSection() {
                       <text x="240" y="80" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="end">52%</text>
                       <circle cx="355" cy="60" r="6" fill="#0F4C81" />
                       <text x="355" y="46" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">70%</text>
-                      
-                      {/* Intersection point (around 2027, ~50%) */}
-                      <circle cx="212" cy="92" r="8" fill="#FFD166" stroke="white" strokeWidth="3" />
                     </svg>
                   </div>
                   
                   {/* Callout badge */}
                   <div className="mt-2 flex justify-center">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#0F4C81] to-[#1a6bb8] text-white shadow-lg">
-                      <div className="w-2 h-2 rounded-full bg-[#FFD166] animate-pulse"></div>
-                      <span className="text-sm font-semibold">AI Search overtakes Traditional Search in 2027</span>
+                      <span className="text-sm font-semibold">AI Search overtakes Traditional Search by 2028</span>
                     </div>
                   </div>
                 </div>
