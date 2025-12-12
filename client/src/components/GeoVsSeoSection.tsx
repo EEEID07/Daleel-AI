@@ -1,23 +1,32 @@
 import { motion } from "framer-motion";
-import { Check, X } from "lucide-react";
 
 export default function GeoVsSeoSection() {
-  const seoItems = [
-    { text: "Optimizes for Google crawlers", included: true },
-    { text: "Focuses on keywords and backlinks", included: true },
-    { text: "Results appear in search rankings", included: true },
-    { text: "Works with AI-generated answers", included: false },
-    { text: "Optimizes for conversational queries", included: false },
-    { text: "Controls brand representation in AI", included: false },
-  ];
-
-  const geoItems = [
-    { text: "Optimizes for AI language models", included: true },
-    { text: "Focuses on structured data and context", included: true },
-    { text: "Results appear in AI conversations", included: true },
-    { text: "Works with ChatGPT, Gemini, Perplexity", included: true },
-    { text: "Optimizes for conversational queries", included: true },
-    { text: "Controls brand representation in AI", included: true },
+  const comparisonData = [
+    {
+      feature: "The Goal",
+      seo: "To rank your website link on Page 1 of Google.",
+      geo: "To make your brand the cited answer in ChatGPT/Gemini."
+    },
+    {
+      feature: "The User Behavior",
+      seo: 'Users type keywords ("best crm dubai") and click links to find answers.',
+      geo: 'Users ask questions ("Who is the best CRM in Dubai and why?") and read the answer directly.'
+    },
+    {
+      feature: "The Metric",
+      seo: "Traffic & Clicks. Success = user visiting your site.",
+      geo: "Share of Voice & Citations. Success = AI recommending you."
+    },
+    {
+      feature: "The Content Strategy",
+      seo: "Writing for the algorithm (keywords, backlink farming).",
+      geo: 'Writing for the "Answer" (structured facts, authoritative sources).'
+    },
+    {
+      feature: "Why it's declining / rising",
+      seo: '"Zero-Click" Future. 50% of searches now end without a click because Google answers it directly.',
+      geo: "High Intent. Users who ask AI for specific advice are much closer to buying."
+    }
   ];
 
   return (
@@ -41,58 +50,44 @@ export default function GeoVsSeoSection() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="rounded-xl border border-border bg-card p-8"
-          >
-            <h3 className="text-xl font-bold text-foreground mb-6">Traditional SEO</h3>
-            <ul className="space-y-4">
-              {seoItems.map((item, index) => (
-                <li key={index} className="flex items-center gap-3">
-                  {item.included ? (
-                    <div className="w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center">
-                      <Check className="w-4 h-4 text-emerald-500" />
-                    </div>
-                  ) : (
-                    <div className="w-6 h-6 rounded-full bg-rose-500/20 flex items-center justify-center">
-                      <X className="w-4 h-4 text-rose-500" />
-                    </div>
-                  )}
-                  <span className={item.included ? "text-foreground" : "text-muted-foreground"}>
-                    {item.text}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="rounded-xl border-2 border-accent bg-card p-8 relative"
-          >
-            <div className="absolute -top-3 left-6 px-3 py-1 bg-accent text-accent-foreground text-xs font-semibold rounded-full">
-              RECOMMENDED
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="rounded-xl border border-border bg-card overflow-hidden"
+        >
+          {/* Header row */}
+          <div className="grid grid-cols-12 bg-muted/50">
+            <div className="col-span-3 p-4 border-r border-border">
+              <span className="font-semibold text-foreground">Feature</span>
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-6">GEO (What we do)</h3>
-            <ul className="space-y-4">
-              {geoItems.map((item, index) => (
-                <li key={index} className="flex items-center gap-3">
-                  <div className="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center">
-                    <Check className="w-4 h-4 text-accent" />
-                  </div>
-                  <span className="text-foreground">{item.text}</span>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-        </div>
+            <div className="col-span-4 p-4 border-r border-border bg-muted/30">
+              <span className="font-semibold text-muted-foreground">SEO (The Old Way)</span>
+            </div>
+            <div className="col-span-5 p-4 bg-[#0F4C81]/10">
+              <span className="font-semibold text-[#0F4C81]">GEO (The New Way)</span>
+            </div>
+          </div>
+          
+          {/* Data rows */}
+          {comparisonData.map((row, index) => (
+            <div 
+              key={index} 
+              className={`grid grid-cols-12 ${index !== comparisonData.length - 1 ? 'border-b border-border' : ''}`}
+            >
+              <div className="col-span-3 p-4 border-r border-border bg-muted/20">
+                <span className="font-medium text-foreground text-sm">{row.feature}</span>
+              </div>
+              <div className="col-span-4 p-4 border-r border-border">
+                <span className="text-muted-foreground text-sm">{row.seo}</span>
+              </div>
+              <div className="col-span-5 p-4 bg-[#0F4C81]/5">
+                <span className="text-foreground text-sm">{row.geo}</span>
+              </div>
+            </div>
+          ))}
+        </motion.div>
       </div>
     </section>
   );
