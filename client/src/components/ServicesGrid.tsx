@@ -573,11 +573,15 @@ export default function ServicesGrid() {
 
         <div className="space-y-24 lg:space-y-32">
           {features.map((feature, index) => (
-            <FeatureBlock
-              key={feature.title}
-              {...feature}
-              delay={index * 0.1}
-            />
+            <div key={feature.title}>
+              {index > 0 && (
+                <div className="border-t border-border/50 mb-24 lg:mb-32" />
+              )}
+              <FeatureBlock
+                {...feature}
+                delay={index * 0.1}
+              />
+            </div>
           ))}
         </div>
       </div>
