@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
+import { Target, Rocket, BarChart3 } from "lucide-react";
 
 interface HeroProps {
   onCtaClick?: () => void;
@@ -57,53 +58,33 @@ export default function Hero({ onCtaClick }: HeroProps) {
       >
         <div className="relative rounded-xl overflow-hidden border border-border shadow-2xl">
           <div className="aspect-[16/9] bg-card flex items-center justify-center">
-            <div className="w-full h-full p-6">
-              <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-6 flex flex-col">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="flex gap-1.5">
-                    <div className="w-3 h-3 rounded-full bg-rose-500/60" />
-                    <div className="w-3 h-3 rounded-full bg-amber-500/60" />
-                    <div className="w-3 h-3 rounded-full bg-emerald-500/60" />
+            <div className="w-full h-full p-8 flex items-center justify-center">
+              <div className="grid grid-cols-3 gap-8 w-full max-w-3xl">
+                {/* Diagnose */}
+                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-[#0F4C81]/10 border border-[#0F4C81]/30">
+                  <div className="w-16 h-16 rounded-full bg-[#0F4C81] flex items-center justify-center mb-4">
+                    <Target className="w-8 h-8 text-white" />
                   </div>
-                  <div className="flex-1 h-6 rounded bg-muted/80" />
+                  <h3 className="text-lg font-bold text-foreground mb-2">Diagnose</h3>
+                  <p className="text-sm text-muted-foreground">Benchmark your AI visibility</p>
                 </div>
                 
-                <div className="flex gap-6 flex-1">
-                  <div className="w-48 shrink-0 space-y-3">
-                    <div className="h-8 rounded bg-primary/20 border border-primary/30" />
-                    <div className="h-6 rounded bg-muted/60 w-3/4" />
-                    <div className="h-6 rounded bg-muted/60 w-full" />
-                    <div className="h-6 rounded bg-muted/60 w-2/3" />
+                {/* Optimize */}
+                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-[#FFD166]/10 border border-[#FFD166]/30">
+                  <div className="w-16 h-16 rounded-full bg-[#FFD166] flex items-center justify-center mb-4">
+                    <Rocket className="w-8 h-8 text-[#0F4C81]" />
                   </div>
-                  
-                  <div className="flex-1 space-y-4">
-                    <div className="grid grid-cols-3 gap-4">
-                      <div className="h-24 rounded-lg bg-accent/10 border border-accent/20 p-3">
-                        <div className="h-3 w-16 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-12 bg-accent/40 rounded" />
-                      </div>
-                      <div className="h-24 rounded-lg bg-primary/10 border border-primary/20 p-3">
-                        <div className="h-3 w-20 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-16 bg-primary/40 rounded" />
-                      </div>
-                      <div className="h-24 rounded-lg bg-accent/10 border border-accent/20 p-3">
-                        <div className="h-3 w-14 bg-muted/60 rounded mb-2" />
-                        <div className="h-8 w-10 bg-accent/40 rounded" />
-                      </div>
-                    </div>
-                    
-                    <div className="h-32 rounded-lg bg-muted/30 border border-border/50 p-4">
-                      <div className="flex items-end gap-2 h-full">
-                        {[40, 65, 45, 80, 55, 90, 70, 85, 60, 95, 75, 88].map((h, i) => (
-                          <div
-                            key={i}
-                            className="flex-1 rounded-t bg-accent/60"
-                            style={{ height: `${h}%` }}
-                          />
-                        ))}
-                      </div>
-                    </div>
+                  <h3 className="text-lg font-bold text-foreground mb-2">Optimize</h3>
+                  <p className="text-sm text-muted-foreground">Transform your digital footprint</p>
+                </div>
+                
+                {/* Monitor */}
+                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+                  <div className="w-16 h-16 rounded-full bg-emerald-500 flex items-center justify-center mb-4">
+                    <BarChart3 className="w-8 h-8 text-white" />
                   </div>
+                  <h3 className="text-lg font-bold text-foreground mb-2">Monitor</h3>
+                  <p className="text-sm text-muted-foreground">Track your optimization score</p>
                 </div>
               </div>
             </div>
