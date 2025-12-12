@@ -31,7 +31,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
           transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
           className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10"
           data-testid="text-hero-subheadline"
-        >A Generative Engine Optimization (GEO) agency helping brands in the MENA region track their presence, increase visibility, and improve the accuracy of their representation on AI search tools like ChatGPT, Perplexity, Gemini and Llama</motion.p>
+        >We benchmark your visibility and accuracy against key competitors on AI search tools like ChatGPT, Perplexity, Gemini and Llama.</motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
