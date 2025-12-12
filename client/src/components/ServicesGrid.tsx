@@ -338,7 +338,7 @@ function FeatureBlock({
       </div>
       
       <div className="flex-1 w-full lg:w-auto">
-        <div className="aspect-[4/3] rounded-xl overflow-hidden border border-border shadow-lg">
+        <div className={`rounded-xl border border-border shadow-lg ${mockupType === "diagnose" ? "" : "aspect-[4/3] overflow-hidden"}`}>
           <div className="w-full h-full bg-card p-4">
             {mockupType === "diagnose" && <DiagnoseMockup />}
             {mockupType === "optimize" && <OptimizeMockup />}
