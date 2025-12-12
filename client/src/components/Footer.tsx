@@ -47,7 +47,7 @@ export default function Footer() {
             className="text-sm text-accent-foreground/70"
             data-testid="text-footer-copyright"
           >
-            © 2025 Daleel. Riyadh • Dubai
+            © 2025 Daleel.
           </p>
         </div>
       </div>
