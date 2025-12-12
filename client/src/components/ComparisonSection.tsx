@@ -51,74 +51,96 @@ export default function ComparisonSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="flex-1 w-full"
           >
-            <div className="rounded-xl overflow-hidden border border-border shadow-lg bg-card p-6">
+            <div className="rounded-xl border border-border shadow-lg bg-card p-8">
               <div className="w-full flex flex-col">
-                <div className="flex items-center gap-2 mb-4">
-                  <TrendingDown className="h-5 w-5 text-rose-500 dark:text-rose-400" />
-                  <span className="text-sm text-muted-foreground">Search market share projection</span>
+                <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center gap-2">
+                    <TrendingDown className="h-5 w-5 text-[#0F4C81]" />
+                    <span className="text-sm font-medium text-foreground">Search Market Share Projection</span>
+                  </div>
+                  {/* Legend */}
+                  <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-2">
+                      <div className="w-3 h-3 rounded-full bg-gray-400"></div>
+                      <span className="text-xs text-muted-foreground">Traditional</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <div className="w-3 h-3 rounded-full bg-[#0F4C81]"></div>
+                      <span className="text-xs text-[#0F4C81] font-medium">AI Search</span>
+                    </div>
+                  </div>
                 </div>
                 
                 <div className="flex-1 flex flex-col justify-center">
-                  <div className="relative h-48">
-                    <svg className="w-full h-full" viewBox="0 0 400 200" fill="none">
-                      {/* Y-axis labels */}
-                      <text x="8" y="25" fill="hsl(var(--muted-foreground))" fontSize="10">100%</text>
-                      <text x="12" y="75" fill="hsl(var(--muted-foreground))" fontSize="10">50%</text>
-                      <text x="16" y="125" fill="hsl(var(--muted-foreground))" fontSize="10">0%</text>
+                  <div className="relative h-56">
+                    <svg className="w-full h-full" viewBox="0 0 400 220" fill="none">
+                      {/* Grid lines */}
+                      <path d="M 50 40 L 360 40" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 50 80 L 360 80" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 50 120 L 360 120" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
+                      <path d="M 50 160 L 360 160" stroke="hsl(var(--border))" strokeWidth="1" opacity="0.3" />
                       
                       {/* X-axis labels */}
-                      <text x="50" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2024</text>
-                      <text x="140" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2026</text>
-                      <text x="230" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2028</text>
-                      <text x="320" y="145" fill="hsl(var(--muted-foreground))" fontSize="10">2030</text>
+                      <text x="70" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2024</text>
+                      <text x="165" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2026</text>
+                      <text x="260" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2028</text>
+                      <text x="355" y="185" fill="hsl(var(--muted-foreground))" fontSize="12" fontWeight="500" textAnchor="middle">2030</text>
                       
-                      {/* Traditional Search line (90% -> 71% -> 48% -> 30%) */}
+                      {/* Area fill for AI Search */}
                       <path
-                        d="M 60 29 L 150 54 L 240 77 L 330 95"
-                        stroke="hsl(var(--muted-foreground))"
-                        strokeWidth="2.5"
-                        strokeDasharray="6 4"
-                        fill="none"
-                        opacity="0.7"
+                        d="M 70 148 L 165 125 L 260 86 L 355 60 L 355 170 L 70 170 Z"
+                        fill="#0F4C81"
+                        opacity="0.1"
                       />
-                      <circle cx="60" cy="29" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
-                      <circle cx="150" cy="54" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
-                      <circle cx="240" cy="77" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
-                      <circle cx="330" cy="95" r="4" fill="hsl(var(--muted-foreground))" opacity="0.7" />
                       
-                      {/* AI Search line (10% -> 29% -> 52% -> 70%) */}
+                      {/* Traditional Search line (90% -> 71% -> 48% -> 30%) - Grey */}
                       <path
-                        d="M 60 111 L 150 96 L 240 73 L 330 55"
-                        stroke="hsl(var(--accent))"
+                        d="M 70 52 L 165 75 L 260 98 L 355 122"
+                        stroke="#9CA3AF"
                         strokeWidth="3"
                         fill="none"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
                       />
-                      <circle cx="60" cy="111" r="4" fill="hsl(var(--accent))" />
-                      <circle cx="150" cy="96" r="4" fill="hsl(var(--accent))" />
-                      <circle cx="240" cy="73" r="4" fill="hsl(var(--accent))" />
-                      <circle cx="330" cy="55" r="4" fill="hsl(var(--accent))" />
+                      {/* Traditional Search data points and labels */}
+                      <circle cx="70" cy="52" r="6" fill="#9CA3AF" />
+                      <text x="70" y="38" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">90%</text>
+                      <circle cx="165" cy="75" r="6" fill="#9CA3AF" />
+                      <text x="165" y="61" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">71%</text>
+                      <circle cx="260" cy="98" r="6" fill="#9CA3AF" />
+                      <text x="280" y="98" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="start">48%</text>
+                      <circle cx="355" cy="122" r="6" fill="#9CA3AF" />
+                      <text x="355" y="138" fill="#6B7280" fontSize="11" fontWeight="600" textAnchor="middle">30%</text>
                       
-                      {/* Intersection point callout (around 2027, ~50%) */}
-                      <circle cx="195" cy="75" r="6" fill="hsl(var(--accent))" stroke="hsl(var(--background))" strokeWidth="2" />
+                      {/* AI Search line (10% -> 29% -> 52% -> 70%) - Blue */}
+                      <path
+                        d="M 70 148 L 165 125 L 260 86 L 355 60"
+                        stroke="#0F4C81"
+                        strokeWidth="3"
+                        fill="none"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                      {/* AI Search data points and labels */}
+                      <circle cx="70" cy="148" r="6" fill="#0F4C81" />
+                      <text x="70" y="164" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">10%</text>
+                      <circle cx="165" cy="125" r="6" fill="#0F4C81" />
+                      <text x="165" y="141" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">29%</text>
+                      <circle cx="260" cy="86" r="6" fill="#0F4C81" />
+                      <text x="240" y="80" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="end">52%</text>
+                      <circle cx="355" cy="60" r="6" fill="#0F4C81" />
+                      <text x="355" y="46" fill="#0F4C81" fontSize="11" fontWeight="600" textAnchor="middle">70%</text>
                       
-                      {/* Callout box */}
-                      <rect x="115" y="160" width="170" height="28" rx="4" fill="hsl(var(--accent))" />
-                      <text x="200" y="178" fill="hsl(var(--accent-foreground))" fontSize="10" fontWeight="600" textAnchor="middle">AI Search overtakes Traditional Search</text>
-                      
-                      {/* Callout line */}
-                      <path d="M 195 81 L 195 160" stroke="hsl(var(--accent))" strokeWidth="1.5" strokeDasharray="3 2" />
+                      {/* Intersection point (around 2027, ~50%) */}
+                      <circle cx="212" cy="92" r="8" fill="#FFD166" stroke="white" strokeWidth="3" />
                     </svg>
                   </div>
                   
-                  {/* Legend */}
-                  <div className="mt-4 flex items-center justify-center gap-6">
-                    <div className="flex items-center gap-2">
-                      <div className="w-4 h-0.5 bg-muted-foreground opacity-70" style={{ borderStyle: 'dashed' }}></div>
-                      <span className="text-xs text-muted-foreground">Traditional Search</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <div className="w-4 h-0.5 bg-accent"></div>
-                      <span className="text-xs text-accent font-medium">AI Search</span>
+                  {/* Callout badge */}
+                  <div className="mt-2 flex justify-center">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#0F4C81] to-[#1a6bb8] text-white shadow-lg">
+                      <div className="w-2 h-2 rounded-full bg-[#FFD166] animate-pulse"></div>
+                      <span className="text-sm font-semibold">AI Search overtakes Traditional Search in 2027</span>
                     </div>
                   </div>
                 </div>
