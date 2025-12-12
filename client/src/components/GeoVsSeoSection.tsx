@@ -1,14 +1,6 @@
 import { motion } from "framer-motion";
 import { Check, X } from "lucide-react";
 
-function SectionIndicator({ number }: { number: number }) {
-  return (
-    <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent text-accent-foreground font-bold text-lg mb-6">
-      {number}
-    </div>
-  );
-}
-
 export default function GeoVsSeoSection() {
   const seoItems = [
     { text: "Optimizes for Google crawlers", included: true },
@@ -38,7 +30,6 @@ export default function GeoVsSeoSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <SectionIndicator number={2} />
           <h2
             className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
             data-testid="text-geo-seo-title"
