@@ -228,7 +228,7 @@ export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
     {
       title: "Optimize",
       description: "Transform your digital footprint.",
-      subtext: "We deploy dialect-ready data structures that turn \"I don't know\" answers into \"I recommend this brand\" answers.",
+      subtext: "We give you a curated list of the most impactful actions for you to increase your visibility and accuracy.",
       icon: Rocket,
       iconBg: "bg-accent",
       mockupType: "optimize" as const,
