@@ -25,7 +25,7 @@ function DiagnoseMockup() {
       borderColor: "border-emerald-500/30",
       dotColor: "bg-emerald-500",
       sentiment: "Premium, Reliable",
-      risk: "Pricing Perception"
+      risk: "Pricing Perception. AI consistently labels it \"expensive\" without highlighting value-adds (like chauffeur service) to justify the cost."
     },
     {
       company: "Regional Challenger Airline",
@@ -35,7 +35,7 @@ function DiagnoseMockup() {
       borderColor: "border-emerald-500/30",
       dotColor: "bg-emerald-500",
       sentiment: "Best Business Class",
-      risk: "Product Tunnel Vision"
+      risk: "Product Tunnel Vision. The AI is obsessed with their signature business seat; other amenities (economy comfort, lounges) get zero visibility."
     },
     {
       company: "Luxury Hospitality Group",
@@ -45,7 +45,7 @@ function DiagnoseMockup() {
       borderColor: "border-emerald-500/30",
       dotColor: "bg-emerald-500",
       sentiment: "Iconic, Opulent",
-      risk: "Amenity Hallucinations"
+      risk: "Amenity Hallucinations. AI frequently confuses amenities between their different properties (e.g., claiming a city hotel has a private beach)."
     },
     {
       company: "Regional Low-Cost Carrier",
@@ -55,7 +55,7 @@ function DiagnoseMockup() {
       borderColor: "border-emerald-500/30",
       dotColor: "bg-emerald-500",
       sentiment: "Cheap, Efficient",
-      risk: "The Budget Trap"
+      risk: "The \"Budget\" Trap. AI strictly categorizes them as \"Budget,\" failing to recommend them to business travelers despite their new premium cabin offerings."
     },
     {
       company: "Emerging Cultural Destination",
@@ -65,7 +65,7 @@ function DiagnoseMockup() {
       borderColor: "border-amber-500/30",
       dotColor: "bg-amber-500",
       sentiment: "Historic, Magical",
-      risk: "Logistics Void"
+      risk: "Logistics Void. AI describes the history perfectly but fails to answer basic logistical questions (e.g., \"How do I get there from Dubai?\")."
     },
     {
       company: "New Mega-Destination",
@@ -75,7 +75,7 @@ function DiagnoseMockup() {
       borderColor: "border-amber-500/30",
       dotColor: "bg-amber-500",
       sentiment: "Visionary, Future",
-      risk: "Ghost Inventory"
+      risk: "\"Ghost\" Inventory. AI knows the project exists but fails to recommend specific open hotels for immediate booking queries."
     },
     {
       company: "Pre-Launch Airline Startup",
@@ -85,7 +85,7 @@ function DiagnoseMockup() {
       borderColor: "border-rose-500/30",
       dotColor: "bg-rose-500",
       sentiment: "Disruptor, Digital",
-      risk: "Rumor Mill"
+      risk: "Rumor Mill. Because no real product exists yet, the AI is hallucinating routes and cabin features based on internet rumors rather than facts."
     },
     {
       company: "Legacy National Carrier",
@@ -95,44 +95,43 @@ function DiagnoseMockup() {
       borderColor: "border-rose-500/30",
       dotColor: "bg-rose-500",
       sentiment: "Improving, Strict",
-      risk: "Legacy Branding"
+      risk: "Legacy Branding. AI still references old branding and outdated cultural restrictions (e.g., dress codes) that no longer exist."
     }
   ];
 
   return (
-    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-3 flex flex-col">
+    <div className="rounded-lg bg-muted/50 border border-border/50 p-3">
       <div className="flex items-center gap-2 mb-2">
         <Target className="h-4 w-4 text-[#0F4C81]" />
         <span className="text-xs font-medium text-foreground">AI Visibility Benchmark</span>
       </div>
       
       {/* Header row */}
-      <div className="grid grid-cols-12 gap-1 px-2 py-1 text-[9px] font-medium text-muted-foreground border-b border-border/50 mb-1">
-        <div className="col-span-4">Company</div>
-        <div className="col-span-2 text-center">Score</div>
-        <div className="col-span-3">Sentiment</div>
-        <div className="col-span-3">Risk</div>
+      <div className="grid grid-cols-12 gap-1 px-2 py-1 text-[8px] font-medium text-muted-foreground border-b border-border/50 mb-1">
+        <div className="col-span-3">Company</div>
+        <div className="col-span-1 text-center">Score</div>
+        <div className="col-span-2">Sentiment</div>
+        <div className="col-span-6">Risk Factor</div>
       </div>
       
-      <div className="space-y-1 flex-1 overflow-hidden">
+      <div className="space-y-1">
         {diagnoseData.map((item, index) => (
           <div 
             key={index}
-            className={`grid grid-cols-12 gap-1 px-2 py-1.5 rounded-md ${item.bgColor} border ${item.borderColor} items-center`}
+            className={`grid grid-cols-12 gap-1 px-2 py-1.5 rounded-md ${item.bgColor} border ${item.borderColor} items-start`}
           >
-            <div className="col-span-4 flex items-center gap-1">
-              <div className={`h-1.5 w-1.5 rounded-full ${item.dotColor} flex-shrink-0`} />
-              <span className="text-[8px] font-medium text-foreground truncate">{item.company}</span>
+            <div className="col-span-3 flex items-center gap-1">
+              <div className={`h-1.5 w-1.5 rounded-full ${item.dotColor} flex-shrink-0 mt-0.5`} />
+              <span className="text-[7px] font-medium text-foreground leading-tight">{item.company}</span>
             </div>
-            <div className="col-span-2 text-center">
-              <span className={`text-[10px] font-bold ${item.scoreColor}`}>{item.score}</span>
-              <span className="text-[7px] text-muted-foreground">/100</span>
+            <div className="col-span-1 text-center">
+              <span className={`text-[9px] font-bold ${item.scoreColor}`}>{item.score}</span>
             </div>
-            <div className="col-span-3">
-              <span className="text-[7px] text-muted-foreground italic">"{item.sentiment}"</span>
+            <div className="col-span-2">
+              <span className="text-[6px] text-muted-foreground italic leading-tight">"{item.sentiment}"</span>
             </div>
-            <div className="col-span-3">
-              <span className="text-[7px] text-foreground/80">{item.risk}</span>
+            <div className="col-span-6">
+              <span className="text-[6px] text-foreground/80 leading-tight">{item.risk}</span>
             </div>
           </div>
         ))}
