@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
 
 interface NavbarProps {
   onCtaClick?: () => void;
@@ -27,10 +28,14 @@ export default function Navbar({ onCtaClick }: NavbarProps) {
         <div className="flex items-center justify-between gap-4 h-16">
           <a
             href="#"
-            className="text-xl font-bold tracking-wide text-accent-foreground"
+            className="flex items-center"
             data-testid="link-logo"
           >
-            daleel
+            <img 
+              src={logoImage} 
+              alt="Daleel.AI" 
+              className="h-10 w-auto brightness-0 invert"
+            />
           </a>
 
           <div className="hidden md:flex items-center gap-8">

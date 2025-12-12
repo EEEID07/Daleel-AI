@@ -1,15 +1,17 @@
+import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
+
 export default function Footer() {
   return (
     <footer className="py-12 px-4 sm:px-6 lg:px-8 bg-accent text-accent-foreground">
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
-            <span
-              className="text-lg font-bold tracking-wide"
-              data-testid="text-footer-logo"
-            >
-              daleel
-            </span>
+            <img 
+              src={logoImage} 
+              alt="Daleel.AI" 
+              className="h-8 w-auto brightness-0 invert"
+              data-testid="img-footer-logo"
+            />
             <span className="text-sm text-accent-foreground/80">
               MENA's First GEO Agency
             </span>
