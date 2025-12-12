@@ -54,41 +54,50 @@ export default function Hero({ onCtaClick }: HeroProps) {
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
-        className="mt-16 w-full max-w-5xl mx-auto px-4"
+        className="mt-16 w-full max-w-4xl mx-auto px-4"
       >
-        <div className="relative rounded-xl overflow-hidden border border-border shadow-2xl">
-          <div className="aspect-[16/9] bg-card flex items-center justify-center">
-            <div className="w-full h-full p-8 flex items-center justify-center">
-              <div className="grid grid-cols-3 gap-8 w-full max-w-3xl">
-                {/* Diagnose */}
-                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-[#0F4C81]/10 border border-[#0F4C81]/30">
-                  <div className="w-16 h-16 rounded-full bg-[#0F4C81] flex items-center justify-center mb-4">
-                    <Target className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2">Diagnose</h3>
-                  <p className="text-sm text-muted-foreground">Benchmark your AI visibility</p>
-                </div>
-                
-                {/* Optimize */}
-                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-[#FFD166]/10 border border-[#FFD166]/30">
-                  <div className="w-16 h-16 rounded-full bg-[#FFD166] flex items-center justify-center mb-4">
-                    <Rocket className="w-8 h-8 text-[#0F4C81]" />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2">Optimize</h3>
-                  <p className="text-sm text-muted-foreground">Transform your digital footprint</p>
-                </div>
-                
-                {/* Monitor */}
-                <div className="flex flex-col items-center text-center p-6 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
-                  <div className="w-16 h-16 rounded-full bg-emerald-500 flex items-center justify-center mb-4">
-                    <BarChart3 className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2">Monitor</h3>
-                  <p className="text-sm text-muted-foreground">Track your optimization score</p>
-                </div>
-              </div>
+        <div className="grid grid-cols-3 gap-6">
+          {/* Diagnose */}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.6 }}
+            className="flex flex-col items-center text-center group"
+          >
+            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#0F4C81] to-[#0F4C81]/80 flex items-center justify-center mb-4 shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <Target className="w-10 h-10 text-white" />
             </div>
-          </div>
+            <h3 className="text-xl font-bold text-foreground mb-2">Diagnose</h3>
+            <p className="text-sm text-muted-foreground">Benchmark your AI visibility</p>
+          </motion.div>
+          
+          {/* Optimize */}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.7 }}
+            className="flex flex-col items-center text-center group"
+          >
+            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#FFD166] to-[#FFD166]/80 flex items-center justify-center mb-4 shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <Rocket className="w-10 h-10 text-[#0F4C81]" />
+            </div>
+            <h3 className="text-xl font-bold text-foreground mb-2">Optimize</h3>
+            <p className="text-sm text-muted-foreground">Transform your digital footprint</p>
+          </motion.div>
+          
+          {/* Monitor */}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.8 }}
+            className="flex flex-col items-center text-center group"
+          >
+            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center mb-4 shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <BarChart3 className="w-10 h-10 text-white" />
+            </div>
+            <h3 className="text-xl font-bold text-foreground mb-2">Monitor</h3>
+            <p className="text-sm text-muted-foreground">Track your optimization score</p>
+          </motion.div>
         </div>
       </motion.div>
     </section>
