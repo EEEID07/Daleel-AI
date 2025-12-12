@@ -16,55 +16,86 @@ interface FeatureBlockProps {
 }
 
 function DiagnoseMockup() {
+  const diagnoseData = [
+    {
+      company: "Global Airline Leader",
+      score: 92,
+      scoreColor: "text-emerald-500",
+      bgColor: "bg-emerald-500/10",
+      borderColor: "border-emerald-500/30",
+      dotColor: "bg-emerald-500",
+      sentiment: "Premium, Reliable",
+      risk: "Pricing Perception"
+    },
+    {
+      company: "Regional Challenger Airline",
+      score: 88,
+      scoreColor: "text-emerald-500",
+      bgColor: "bg-emerald-500/10",
+      borderColor: "border-emerald-500/30",
+      dotColor: "bg-emerald-500",
+      sentiment: "Best Business Class",
+      risk: "Product Tunnel Vision"
+    },
+    {
+      company: "Legacy National Carrier",
+      score: 45,
+      scoreColor: "text-rose-500",
+      bgColor: "bg-rose-500/10",
+      borderColor: "border-rose-500/30",
+      dotColor: "bg-rose-500",
+      sentiment: "Improving, Strict",
+      risk: "Legacy Branding"
+    },
+    {
+      company: "New Mega-Destination",
+      score: 58,
+      scoreColor: "text-amber-500",
+      bgColor: "bg-amber-500/10",
+      borderColor: "border-amber-500/30",
+      dotColor: "bg-amber-500",
+      sentiment: "Visionary, Future",
+      risk: "Ghost Inventory"
+    }
+  ];
+
   return (
-    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-5 flex flex-col">
-      <div className="flex items-center gap-2 mb-4">
-        <div className="h-5 w-5 rounded bg-accent/30" />
-        <div className="h-3 w-24 rounded bg-muted/80" />
+    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-4 flex flex-col">
+      <div className="flex items-center gap-2 mb-3">
+        <Target className="h-4 w-4 text-[#0F4C81]" />
+        <span className="text-xs font-medium text-foreground">AI Visibility Benchmark</span>
       </div>
       
-      <div className="space-y-3 flex-1">
-        <div className="flex items-center justify-between p-3 rounded-lg bg-card/50 border border-border/50">
-          <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-accent/20 border border-accent/30" />
-            <div>
-              <div className="h-3 w-20 rounded bg-foreground/20 mb-1" />
-              <div className="h-2 w-16 rounded bg-muted-foreground/30" />
+      {/* Header row */}
+      <div className="grid grid-cols-12 gap-2 px-2 py-1.5 text-[10px] font-medium text-muted-foreground border-b border-border/50 mb-2">
+        <div className="col-span-4">Company Profile</div>
+        <div className="col-span-2 text-center">Score</div>
+        <div className="col-span-3">Sentiment</div>
+        <div className="col-span-3">Risk Factor</div>
+      </div>
+      
+      <div className="space-y-1.5 flex-1 overflow-hidden">
+        {diagnoseData.map((item, index) => (
+          <div 
+            key={index}
+            className={`grid grid-cols-12 gap-2 p-2 rounded-md ${item.bgColor} border ${item.borderColor} items-center`}
+          >
+            <div className="col-span-4 flex items-center gap-1.5">
+              <div className={`h-2 w-2 rounded-full ${item.dotColor} flex-shrink-0`} />
+              <span className="text-[10px] font-medium text-foreground truncate">{item.company}</span>
+            </div>
+            <div className="col-span-2 text-center">
+              <span className={`text-sm font-bold ${item.scoreColor}`}>{item.score}</span>
+              <span className="text-[9px] text-muted-foreground">/100</span>
+            </div>
+            <div className="col-span-3">
+              <span className="text-[9px] text-muted-foreground italic">"{item.sentiment}"</span>
+            </div>
+            <div className="col-span-3">
+              <span className="text-[9px] text-foreground/80">{item.risk}</span>
             </div>
           </div>
-          <div className="text-right">
-            <div className="text-lg font-bold text-accent">87%</div>
-            <div className="text-xs text-muted-foreground">visibility</div>
-          </div>
-        </div>
-        
-        <div className="flex items-center justify-between p-3 rounded-lg bg-card/50 border border-border/50">
-          <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-primary/20 border border-primary/30" />
-            <div>
-              <div className="h-3 w-24 rounded bg-foreground/20 mb-1" />
-              <div className="h-2 w-14 rounded bg-muted-foreground/30" />
-            </div>
-          </div>
-          <div className="text-right">
-            <div className="text-lg font-bold text-primary">62%</div>
-            <div className="text-xs text-muted-foreground">visibility</div>
-          </div>
-        </div>
-        
-        <div className="flex items-center justify-between p-3 rounded-lg bg-card/50 border border-border/50">
-          <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-amber-500/20 border border-amber-500/30" />
-            <div>
-              <div className="h-3 w-18 rounded bg-foreground/20 mb-1" />
-              <div className="h-2 w-12 rounded bg-muted-foreground/30" />
-            </div>
-          </div>
-          <div className="text-right">
-            <div className="text-lg font-bold text-amber-500 dark:text-amber-400">45%</div>
-            <div className="text-xs text-muted-foreground">visibility</div>
-          </div>
-        </div>
+        ))}
       </div>
     </div>
   );
