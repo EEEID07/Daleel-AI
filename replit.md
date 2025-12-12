@@ -2,7 +2,15 @@
 
 ## Overview
 
-Daleel is a landing page for MENA's first Generative Engine Optimization (GEO) agency. The application helps Arabic brands optimize their presence on Large Language Models (ChatGPT, Gemini, Mistral). This is a React-based marketing site with a dark mode tech aesthetic, featuring animated knowledge graph visualizations and a professional consulting design language.
+Daleel is a landing page for MENA's first Generative Engine Optimization (GEO) agency. The application helps Arabic brands optimize their presence on Large Language Models (ChatGPT, Gemini, Mistral). This is a React-based marketing site with a clean, minimal, professional design inspired by Telepathic (itstelepathic.com), featuring dashboard mockups and alternating service layouts.
+
+## Recent Changes (December 2024)
+
+- **Redesigned to match Telepathic.com style**: Clean, minimal, professional aesthetic
+- **Hero section**: Single CTA ("Get a demo"), gradient headline, dashboard mockup visualization
+- **Services section**: Alternating left/right layout for Diagnose, Optimize, Monitor features
+- **Monitor feature**: Marked as "Coming Soon" with badge
+- **Simplified navbar/footer**: Minimal design with essential links only
 
 ## User Preferences
 
