@@ -1,5 +1,7 @@
 import logoImage from "@assets/Gemini_Generated_Image_esd0axesd0axesd0_1765555388877.png";
 
+import Gemini_Generated_Image_5j8i5r5j8i5r5j8i from "@assets/Gemini_Generated_Image_5j8i5r5j8i5r5j8i.png";
+
 export default function Footer() {
   return (
     <footer className="py-12 px-4 sm:px-6 lg:px-8 bg-accent text-accent-foreground">
@@ -7,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <img 
-              src={logoImage} 
+              src={Gemini_Generated_Image_5j8i5r5j8i5r5j8i} 
               alt="Daleel.AI" 
               className="h-10 w-auto rounded"
               data-testid="img-footer-logo"
