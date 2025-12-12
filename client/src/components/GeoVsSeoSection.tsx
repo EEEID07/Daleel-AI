@@ -13,29 +13,49 @@ export default function GeoVsSeoSection() {
 
   const comparisonData = [
     {
-      feature: "The Goal",
-      seo: "To rank your website link on Page 1 of Google.",
-      geo: "To make your brand the cited answer in AI Searches such as ChatGPT and Gemini."
+      feature: "1. The Primary Goal",
+      seo: "Traffic. Get users to click a link and visit the website.",
+      geo: "Utility. Be the direct answer cited by the AI (Zero-Click)."
     },
     {
-      feature: "The User Behavior",
-      seo: 'Users type keywords ("best crm dubai") and click links to find answers.',
-      geo: 'Users ask questions ("What is the best CRM in Dubai and why?") and read the answer directly.'
+      feature: "2. User Behavior",
+      seo: '"I am Researching." Users browse multiple tabs to compare options.',
+      geo: '"I Need a Solution." Users want a single, verified answer immediately.'
     },
     {
-      feature: "The Metric",
-      seo: "Traffic & Clicks. Success = user visiting your site.",
-      geo: "Share of Voice & Citations. Success = AI recommending you."
+      feature: "3. Content Strategy",
+      seo: "Keywords & Volume. Long-form articles targeting specific search phrases.",
+      geo: "Facts & Structure. Concise, data-rich answers formatted for machine reading."
     },
     {
-      feature: "The Content Strategy",
-      seo: "Writing for the algorithm (keywords, backlink farming).",
-      geo: 'Writing for the "Answer" (structured facts, authoritative sources).'
+      feature: "4. Data Strategy",
+      seo: "Unstructured Text. Information locked in paragraphs or PDFs is fine if keywords are present.",
+      geo: 'Knowledge Graph (Entity-First). Data must be structured (tables, databases) so AI understands relationships (e.g., "CEO of," "Price of").'
     },
     {
-      feature: "Why it's declining / rising",
-      seo: '"Zero-Click" Future. 50% of searches now end without a click because Google answers it directly.',
-      geo: "High Intent. Users who ask AI for specific advice are much closer to buying."
+      feature: "5. Technical Strategy",
+      seo: "Meta Tags. Optimizing title tags and meta descriptions for human clicks.",
+      geo: "Schema Markup. Optimizing code (JSON-LD) to explicitly label data for machine comprehension."
+    },
+    {
+      feature: "6. Infrastructure",
+      seo: "Indexability. Ensuring Google can find the page.",
+      geo: 'Retrieval (RAG) Ready. Organizing content in "chunks" so AI can retrieve specific segments easily.'
+    },
+    {
+      feature: "7. Digital PR",
+      seo: 'Backlinks. Getting other sites to link to you to boost "PageRank."',
+      geo: 'Mentions & Co-occurrence. Being mentioned alongside other authority brands (even without a link) to build "Trust."'
+    },
+    {
+      feature: "8. Reputation",
+      seo: "Star Ratings. Visual trust signals for humans (e.g., 5 stars on a landing page).",
+      geo: 'Sentiment Analysis. The text of reviews matters; AI reads "buggy software" and summarizes it as a negative fact.'
+    },
+    {
+      feature: "9. The KPI (Metric)",
+      seo: 'Rankings & Sessions. "We are #1 for keyword X."',
+      geo: 'Share of Voice. "We are cited in 60% of AI answers for topic X."'
     }
   ];
 
@@ -91,16 +111,16 @@ export default function GeoVsSeoSection() {
           {/* Header row */}
           <div className="grid grid-cols-12 bg-muted/50">
             <div className="col-span-3 p-4 border-r border-border">
-              <span className="font-semibold text-foreground">Feature</span>
+              <span className="font-semibold text-foreground">Strategic Pillar</span>
             </div>
             <div className="col-span-4 p-4 border-r border-border bg-muted/30">
-              <span className="font-semibold text-muted-foreground">SEO (The Old Way)</span>
+              <span className="font-semibold text-muted-foreground">SEO (Traditional)</span>
             </div>
             <div className="col-span-5 p-4 bg-[#0F4C81]/15 border-l-2 border-t-2 border-r-2 border-[#0F4C81] rounded-tr-lg relative">
               <div className="absolute -top-3 right-4 px-3 py-1 bg-[#0F4C81] text-white text-xs font-semibold rounded-full">
                 WHAT WE OFFER
               </div>
-              <span className="font-semibold text-[#0F4C81]">AEO (The New Way)</span>
+              <span className="font-semibold text-[#0F4C81]">AEO (The Future)</span>
             </div>
           </div>
           
