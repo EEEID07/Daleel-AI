@@ -259,29 +259,106 @@ function DiagnoseMockup() {
 }
 
 function OptimizeMockup() {
+  const optimizeData = [
+    {
+      phase: "Phase 1: Technical & Schema",
+      phaseColor: "text-[#0F4C81]",
+      phaseBg: "bg-[#0F4C81]/10",
+      items: [
+        {
+          action: 'Deploy "Family" Schema (Economy Pages)',
+          why: 'Currently, AI sees your Economy page as generic text. We will wrap "Kids Meals," "Nanny Service," and "IFE Screen Size" in structured Service code.',
+          impact: '+25% Share of Voice in "Family Holiday" queries. The AI will finally have the data to recommend you against competitors for family trips.'
+        },
+        {
+          action: 'Fix "Lounge Access" Data Gap',
+          why: 'Create a specific Table on your "Fares" page that explicitly links FareClass: Silver to LoungeAccess: False.',
+          impact: 'Reduces Hallucinations. Stops the AI from promising lounge access to ineligible passengers, preventing customer service friction at the airport.'
+        },
+        {
+          action: '"Stopover" Entity Linking',
+          why: 'Update Knowledge Graph entries to explicitly link your airline entity to your "Hub City Tourism" entity.',
+          impact: '+15% Stopover Traffic. AI models will start recommending your airline not just for the flight, but as a "two-in-one" holiday experience.'
+        }
+      ]
+    },
+    {
+      phase: "Phase 2: Content & Sentiment",
+      phaseColor: "text-amber-600",
+      phaseBg: "bg-amber-500/10",
+      items: [
+        {
+          action: '"Affordable Luxury" Articles',
+          why: 'Perplexity flags you as "Expensive." We will publish articles on medium-tier travel blogs comparing your "Economy Value" vs. Budget Airlines.',
+          impact: 'Improves "Value" Score. When users ask "Is [Airline] worth the price?", Perplexity will have recent citations to justify the cost.'
+        },
+        {
+          action: '"Wi-Fi Policy" Clarity Page',
+          why: 'Create a dedicated /ask-us page that clearly defines Wi-Fi costs in a strict Q&A format (e.g., "Is Wi-Fi free?").',
+          impact: 'Fact Accuracy. Google Gemini relies on Q&A formats for its "AI Overviews." This ensures the snippet shown in search results is accurate.'
+        },
+        {
+          action: '"Beyond the Seat" Campaign',
+          why: 'Flood training data (Reddit/TripAdvisor) with reviews focusing on service and dining rather than just the seat.',
+          impact: 'Broader Brand Appeal. Trains the AI to associate your brand with "Hospitality" and "Dining," not just "Privacy" and "Hardware."'
+        }
+      ]
+    },
+    {
+      phase: "Phase 3: Authority & Defense",
+      phaseColor: "text-emerald-600",
+      phaseBg: "bg-emerald-500/10",
+      items: [
+        {
+          action: 'WikiData "Subsidiary" Cleanup',
+          why: 'Ensure all subsidiary brands (Holidays, Cargo, Hotels) are correctly linked as "Children" of the parent airline in WikiData.',
+          impact: 'Cross-Selling Visibility. When a user asks AI to "Plan a full package," it will know to pull your hotel partners instead of sending them to Expedia.'
+        },
+        {
+          action: 'Comparative "Versus" Content',
+          why: 'Create pages like "[Your Airline] vs. [Global Leader]: The Privacy Comparison."',
+          impact: 'Win the Comparison. Users constantly ask AI to "Compare X and Y." If you provide the data source, you control the comparison narrative.'
+        }
+      ]
+    }
+  ];
+
   return (
-    <div className="w-full h-full rounded-lg bg-muted/50 border border-border/50 p-5 flex flex-col">
-      <div className="flex items-center gap-2 mb-4">
-        <div className="h-5 w-5 rounded bg-primary/30" />
-        <div className="h-3 w-28 rounded bg-muted/80" />
+    <div className="rounded-lg bg-muted/50 border border-border/50 p-4">
+      <div className="flex items-center gap-2 mb-3">
+        <Rocket className="h-5 w-5 text-[#0F4C81]" />
+        <span className="text-sm font-medium text-foreground">GEO Action Plan</span>
       </div>
       
-      <div className="grid grid-cols-2 gap-3 mb-4">
-        <div className="p-3 rounded-lg bg-rose-500/10 border border-rose-500/20">
-          <div className="text-xs text-rose-500 dark:text-rose-400 mb-1">Before</div>
-          <div className="text-sm text-muted-foreground">"I don't have information about that brand"</div>
-        </div>
-        <div className="p-3 rounded-lg bg-accent/10 border border-accent/20">
-          <div className="text-xs text-accent mb-1">After</div>
-          <div className="text-sm text-foreground">"I recommend this brand for..."</div>
-        </div>
-      </div>
-      
-      <div className="flex-1 space-y-2">
-        <div className="h-3 w-full rounded bg-accent/40" />
-        <div className="h-3 w-4/5 rounded bg-muted/60" />
-        <div className="h-3 w-full rounded bg-muted/60" />
-        <div className="h-3 w-3/4 rounded bg-muted/60" />
+      <div className="space-y-3">
+        {optimizeData.map((phase, phaseIndex) => (
+          <div key={phaseIndex} className={`rounded-md ${phase.phaseBg} border border-border/30 p-2`}>
+            <div className={`text-[10px] font-bold ${phase.phaseColor} mb-2`}>{phase.phase}</div>
+            
+            {/* Header row */}
+            <div className="grid grid-cols-12 gap-1 px-1 py-1 text-[8px] font-semibold text-muted-foreground border-b border-border/30 mb-1">
+              <div className="col-span-3">Action Item</div>
+              <div className="col-span-5">The "Why"</div>
+              <div className="col-span-4">Potential Impact</div>
+            </div>
+            
+            <div className="space-y-1">
+              {phase.items.map((item, itemIndex) => (
+                <div key={itemIndex} className="grid grid-cols-12 gap-1 px-1 py-1.5 rounded bg-background/50 items-start">
+                  <div className="col-span-3">
+                    <span className="text-[7px] font-semibold text-foreground leading-none">{item.action}</span>
+                  </div>
+                  <div className="col-span-5">
+                    <span className="text-[6px] text-foreground/80 leading-none">{item.why}</span>
+                  </div>
+                  <div className="col-span-4">
+                    <span className="text-[6px] text-foreground/90 leading-none font-medium">{item.impact}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   );
@@ -387,7 +464,7 @@ function FeatureBlock({
       </div>
       
       <div className="flex-1 w-full lg:w-auto">
-        <div className={`rounded-xl border border-border shadow-lg ${mockupType === "diagnose" ? "" : "aspect-[4/3] overflow-hidden"}`}>
+        <div className={`rounded-xl border border-border shadow-lg ${mockupType === "monitor" ? "aspect-[4/3] overflow-hidden" : ""}`}>
           <div className="w-full h-full bg-card p-4">
             {mockupType === "diagnose" && <DiagnoseMockup />}
             {mockupType === "optimize" && <OptimizeMockup />}
