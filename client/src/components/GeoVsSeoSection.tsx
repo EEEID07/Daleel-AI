@@ -55,7 +55,7 @@ export default function GeoVsSeoSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="rounded-xl border border-border bg-card overflow-hidden relative"
+          className="rounded-xl border border-border bg-card overflow-visible relative mt-4"
         >
           {/* Header row */}
           <div className="grid grid-cols-12 bg-muted/50">
