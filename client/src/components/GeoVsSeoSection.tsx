@@ -5,12 +5,12 @@ export default function GeoVsSeoSection() {
     {
       feature: "The Goal",
       seo: "To rank your website link on Page 1 of Google.",
-      geo: "To make your brand the cited answer in ChatGPT/Gemini."
+      geo: "To make your brand the cited answer in AI Searches such as ChatGPT and Gemini."
     },
     {
       feature: "The User Behavior",
       seo: 'Users type keywords ("best crm dubai") and click links to find answers.',
-      geo: 'Users ask questions ("Who is the best CRM in Dubai and why?") and read the answer directly.'
+      geo: 'Users ask questions ("What is the best CRM in Dubai and why?") and read the answer directly.'
     },
     {
       feature: "The Metric",
