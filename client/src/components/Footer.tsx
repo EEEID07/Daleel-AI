@@ -9,7 +9,7 @@ export default function Footer() {
             <img 
               src={logoImage} 
               alt="Daleel.AI" 
-              className="h-8 w-auto brightness-0 invert"
+              className="h-10 w-auto rounded"
               data-testid="img-footer-logo"
             />
             <span className="text-sm text-accent-foreground/80">
