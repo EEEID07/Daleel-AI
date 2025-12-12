@@ -55,7 +55,7 @@ export default function GeoVsSeoSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="rounded-xl border border-border bg-card overflow-hidden"
+          className="rounded-xl border border-border bg-card overflow-hidden relative"
         >
           {/* Header row */}
           <div className="grid grid-cols-12 bg-muted/50">
@@ -65,7 +65,10 @@ export default function GeoVsSeoSection() {
             <div className="col-span-4 p-4 border-r border-border bg-muted/30">
               <span className="font-semibold text-muted-foreground">SEO (The Old Way)</span>
             </div>
-            <div className="col-span-5 p-4 bg-[#0F4C81]/10">
+            <div className="col-span-5 p-4 bg-[#0F4C81]/15 border-l-2 border-t-2 border-r-2 border-[#0F4C81] rounded-tr-lg relative">
+              <div className="absolute -top-3 right-4 px-3 py-1 bg-[#0F4C81] text-white text-xs font-semibold rounded-full">
+                WHAT WE OFFER
+              </div>
               <span className="font-semibold text-[#0F4C81]">GEO (The New Way)</span>
             </div>
           </div>
@@ -82,7 +85,7 @@ export default function GeoVsSeoSection() {
               <div className="col-span-4 p-4 border-r border-border">
                 <span className="text-muted-foreground text-sm">{row.seo}</span>
               </div>
-              <div className="col-span-5 p-4 bg-[#0F4C81]/5">
+              <div className={`col-span-5 p-4 bg-[#0F4C81]/10 border-l-2 border-r-2 border-[#0F4C81] ${index === comparisonData.length - 1 ? 'border-b-2 rounded-br-lg' : ''}`}>
                 <span className="text-foreground text-sm">{row.geo}</span>
               </div>
             </div>
