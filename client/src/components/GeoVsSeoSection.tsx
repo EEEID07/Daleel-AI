@@ -45,9 +45,7 @@ export default function GeoVsSeoSection() {
           >
             GEO vs. SEO
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Traditional SEO optimizes for search engines. GEO optimizes for AI — the new way customers discover brands.
-          </p>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Traditional Search Engine Optimization (SEO) optimizes for search engines. Generative Engine Optimization (GEO) optimizes for AI — the new way customers discover brands.</p>
         </motion.div>
 
         <motion.div
