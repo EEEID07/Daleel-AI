@@ -484,7 +484,7 @@ interface ServicesGridProps {
 export default function ServicesGrid({ onCtaClick }: ServicesGridProps) {
   const features = [
     {
-      title: "Diagnose",
+      title: "Diagnoze",
       description: "See your brand through the eyes of the AI.",
       subtext: "We benchmark your visibility and accuracy against key competitors on AI search tools like ChatGPT, Perplexity and Gemini.",
       icon: Target,

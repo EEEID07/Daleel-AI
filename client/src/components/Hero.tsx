@@ -67,7 +67,7 @@ export default function Hero({ onCtaClick }: HeroProps) {
             <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#0F4C81] to-[#0F4C81]/80 flex items-center justify-center mb-4 shadow-lg group-hover:scale-105 transition-transform duration-300">
               <Target className="w-10 h-10 text-white" />
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-2">Diagnose</h3>
+            <h3 className="text-xl font-bold text-foreground mb-2">Diagnoze</h3>
             <p className="text-sm text-muted-foreground">Benchmark your AI visibility</p>
           </motion.div>
           
